@@ -24,11 +24,6 @@
   "value": 172183552,
   "name": "SHELTON CAPITAL MANAGEMENT"
  },
- "1003518": {
-  "shares": 126074,
-  "value": 134282678,
-  "name": "AGF MANAGEMENT LTD"
- },
  "1005186": {
   "shares": 350,
   "value": 372789,
@@ -1133,6 +1128,11 @@
   "shares": 99398,
   "value": 102280137,
   "name": "WHITTIER TRUST CO"
+ },
+ "1138486": {
+  "shares": 1152,
+  "value": 1227007,
+  "name": "1834 INVESTMENT ADVISORS CO"
  },
  "1140022": {
   "shares": 1060462,
@@ -2298,11 +2298,6 @@
   "shares": 14835,
   "value": 15800907,
   "name": "DISCOVERY CAPITAL MANAGEMENT, LLC / CT"
- },
- "1389574": {
-  "shares": 2244,
-  "value": 2390107,
-  "name": "Nicholas Investment Partners, LP"
  },
  "1389709": {
   "shares": 2213,
@@ -6649,6 +6644,11 @@
   "value": 5432063,
   "name": "Meristead Wealth, LLC"
  },
+ "1726609": {
+  "shares": 301,
+  "value": 320599,
+  "name": "AAF Wealth Management, LLC"
+ },
  "1726752": {
   "shares": 4109,
   "value": 4376023,
@@ -6913,6 +6913,11 @@
   "shares": 14,
   "value": 14912,
   "name": "Providence Capital Advisors, LLC"
+ },
+ "1730815": {
+  "shares": 1648,
+  "value": 1755301,
+  "name": "Poehling Capital Management, INC."
  },
  "1730817": {
   "shares": 4512,
@@ -7864,6 +7869,11 @@
   "value": 6471715,
   "name": "Global Wealth Management Investment Advisory, Inc."
  },
+ "1767868": {
+  "shares": 3250,
+  "value": 3461608,
+  "name": "Inscription Capital, LLC"
+ },
  "1767902": {
   "shares": 4213,
   "value": 4486840,
@@ -8158,11 +8168,6 @@
   "shares": 465,
   "value": 495276,
   "name": "HEMMING& WEALTH MANAGEMENT, INC."
- },
- "1783412": {
-  "shares": 9524,
-  "value": 10144601,
-  "name": "IFG Advisors, LLC"
  },
  "1783599": {
   "shares": 2255,
@@ -12149,6 +12154,11 @@
   "value": 1620025,
   "name": "Verum Partners LLC"
  },
+ "1959790": {
+  "shares": 2760,
+  "value": 2940478,
+  "name": "Fortis Capital Advisors, LLC"
+ },
  "1960144": {
   "shares": 1279,
   "value": 1361690,
@@ -12208,6 +12218,11 @@
   "shares": 500,
   "value": 532555,
   "name": "Compound Global Advisors, LLC"
+ },
+ "1962457": {
+  "shares": 3476,
+  "value": 3702322,
+  "name": "Northern Financial Advisors Inc"
  },
  "1962465": {
   "shares": 726,
@@ -13204,6 +13219,11 @@
   "value": 16692588,
   "name": "SYON CAPITAL LLC"
  },
+ "1999514": {
+  "shares": 2392,
+  "value": 2547743,
+  "name": "denkapparat Operations GmbH"
+ },
  "1999606": {
   "shares": 177462,
   "value": 194975572,
@@ -13463,6 +13483,11 @@
   "shares": 227,
   "value": 241780,
   "name": "Peirce Capital Management, LLC"
+ },
+ "2008171": {
+  "shares": 6071,
+  "value": 6466638,
+  "name": "TRITONPOINT WEALTH, LLC"
  },
  "2008409": {
   "shares": 10362,
@@ -14203,6 +14228,11 @@
   "shares": 742,
   "value": 790816,
   "name": "Embree Financial Group"
+ },
+ "2021047": {
+  "shares": 5603,
+  "value": 5967690,
+  "name": "SEEDS INVESTOR LLC"
  },
  "2021208": {
   "shares": 1284,
@@ -15303,6 +15333,11 @@
   "shares": 968,
   "value": 1031026,
   "name": "BXM Wealth LLC"
+ },
+ "2052441": {
+  "shares": 683,
+  "value": 727470,
+  "name": "T3 Companies, LLC"
  },
  "2052481": {
   "shares": 1000,
@@ -19173,11 +19208,6 @@
   "shares": 632,
   "value": 673608,
   "name": "INVESTMENT MANAGEMENT CORP /VA/ /ADV"
- },
- "791191": {
-  "shares": 1126,
-  "value": 964788,
-  "name": "ANDERSON HOAGLAND & CO"
  },
  "791490": {
   "shares": 1600,

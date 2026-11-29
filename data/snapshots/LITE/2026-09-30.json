@@ -159,11 +159,6 @@
   "value": 149142,
   "name": "BESSEMER GROUP INC"
  },
- "1054677": {
-  "shares": 1002,
-  "value": 973582,
-  "name": "ALBION FINANCIAL GROUP /UT"
- },
  "1055964": {
   "shares": 193677,
   "value": 188110722,
@@ -4809,11 +4804,6 @@
   "value": 84500,
   "name": "Vanguard National Trust Co"
  },
- "1984475": {
-  "shares": 717,
-  "value": 699102,
-  "name": "Plato Investment Management Ltd"
- },
  "1985284": {
   "shares": 6,
   "value": 5828,
@@ -4893,11 +4883,6 @@
   "shares": 35242,
   "value": 34229145,
   "name": "Marex Group Ltd  (MRX)"
- },
- "1997685": {
-  "shares": 3,
-  "value": 2914,
-  "name": "Arlington Trust Co LLC"
  },
  "1998000": {
   "shares": 1837,
@@ -5008,6 +4993,11 @@
   "shares": 30,
   "value": 29137,
   "name": "Bare Financial Services, Inc"
+ },
+ "2009539": {
+  "shares": 2072,
+  "value": 2012451,
+  "name": "Rakuten Securities, Inc."
  },
  "2009591": {
   "shares": 2,
@@ -5198,6 +5188,11 @@
   "shares": 2,
   "value": 1943,
   "name": "American Capital Advisory, LLC"
+ },
+ "2019316": {
+  "shares": 4,
+  "value": 3886,
+  "name": "Heritage Family Offices, LLP"
  },
  "2019663": {
   "shares": 243,

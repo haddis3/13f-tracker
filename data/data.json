@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T03:50:06.021835Z",
+ "generated": "2026-11-29T02:59:02.445082Z",
  "quarters": [
   "2026-09-30"
  ],
@@ -10,9 +10,9 @@
    "tl": [
     {
      "q": "2026-09-30",
-     "holders": 1864,
+     "holders": 1865,
      "valueB": 179.91,
-     "neu": 1864,
+     "neu": 1865,
      "inc": 0,
      "dec": 0,
      "sold": 0
@@ -145,13 +145,13 @@
   },
   "MU": {
    "name": "MICRON TECHNOLOGY",
-   "sharesM": 855.4,
+   "sharesM": 855.3,
    "tl": [
     {
      "q": "2026-09-30",
-     "holders": 4013,
-     "valueB": 881.73,
-     "neu": 4013,
+     "holders": 4019,
+     "valueB": 881.62,
+     "neu": 4019,
      "inc": 0,
      "dec": 0,
      "sold": 0
@@ -294,9 +294,9 @@
    "tl": [
     {
      "q": "2026-09-30",
-     "holders": 1430,
+     "holders": 1429,
      "valueB": 76.66,
-     "neu": 1430,
+     "neu": 1429,
      "inc": 0,
      "dec": 0,
      "sold": 0

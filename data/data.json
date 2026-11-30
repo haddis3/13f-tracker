@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T02:59:02.445082Z",
+ "generated": "2026-11-30T03:17:55.629047Z",
  "quarters": [
   "2026-09-30"
  ],
@@ -145,13 +145,13 @@
   },
   "MU": {
    "name": "MICRON TECHNOLOGY",
-   "sharesM": 855.3,
+   "sharesM": 854.4,
    "tl": [
     {
      "q": "2026-09-30",
-     "holders": 4019,
-     "valueB": 881.62,
-     "neu": 4019,
+     "holders": 4015,
+     "valueB": 880.65,
+     "neu": 4015,
      "inc": 0,
      "dec": 0,
      "sold": 0

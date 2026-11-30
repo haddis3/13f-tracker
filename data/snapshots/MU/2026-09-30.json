@@ -24,6 +24,11 @@
   "value": 172183552,
   "name": "SHELTON CAPITAL MANAGEMENT"
  },
+ "1003518": {
+  "shares": 126074,
+  "value": 134282678,
+  "name": "AGF MANAGEMENT LTD"
+ },
  "1005186": {
   "shares": 350,
   "value": 372789,
@@ -693,6 +698,11 @@
   "shares": 2219,
   "value": 2363479,
   "name": "TRUST CO OF OKLAHOMA"
+ },
+ "1084683": {
+  "shares": 929,
+  "value": 989487,
+  "name": "GREENWOOD GEARHART LLC"
  },
  "1085163": {
   "shares": 954,
@@ -1844,11 +1854,6 @@
   "value": 2426321,
   "name": "KNIGHTSBRIDGE ASSET MANAGEMENT, LLC"
  },
- "1332905": {
-  "shares": 36566,
-  "value": 38947215,
-  "name": "Curi Capital, LLC"
- },
  "1333792": {
   "shares": 4192,
   "value": 4464941,
@@ -2298,6 +2303,11 @@
   "shares": 14835,
   "value": 15800907,
   "name": "DISCOVERY CAPITAL MANAGEMENT, LLC / CT"
+ },
+ "1389574": {
+  "shares": 2244,
+  "value": 2390107,
+  "name": "Nicholas Investment Partners, LP"
  },
  "1389709": {
   "shares": 2213,
@@ -2934,11 +2944,6 @@
   "value": 5476152,
   "name": "Mesirow Financial Investment Management, Inc."
  },
- "1469751": {
-  "shares": 15649,
-  "value": 16668012,
-  "name": "RiverFront Investment Group, LLC"
- },
  "1470723": {
   "shares": 15000,
   "value": 15976650,
@@ -3483,11 +3488,6 @@
   "shares": 2705,
   "value": 2881092,
   "name": "Redhawk Wealth Advisors, Inc."
- },
- "1535845": {
-  "shares": 1158289,
-  "value": 1233705197,
-  "name": "HEALTHCARE OF ONTARIO PENSION PLAN TRUST FUND"
  },
  "1535847": {
   "shares": 211789,
@@ -6514,11 +6514,6 @@
   "value": 5326,
   "name": "Security National Bank"
  },
- "1720292": {
-  "shares": 204,
-  "value": 217282,
-  "name": "Compass Advisory Group LLC"
- },
  "1720777": {
   "shares": 931,
   "value": 992037,
@@ -6913,11 +6908,6 @@
   "shares": 14,
   "value": 14912,
   "name": "Providence Capital Advisors, LLC"
- },
- "1730815": {
-  "shares": 1648,
-  "value": 1755301,
-  "name": "Poehling Capital Management, INC."
  },
  "1730817": {
   "shares": 4512,
@@ -8168,6 +8158,11 @@
   "shares": 465,
   "value": 495276,
   "name": "HEMMING& WEALTH MANAGEMENT, INC."
+ },
+ "1783412": {
+  "shares": 9524,
+  "value": 10144601,
+  "name": "IFG Advisors, LLC"
  },
  "1783599": {
   "shares": 2255,
@@ -10178,11 +10173,6 @@
   "shares": 16507,
   "value": 17582282,
   "name": "Spire Wealth Management"
- },
- "1858782": {
-  "shares": 1378,
-  "value": 1287319,
-  "name": "Canvas Wealth Advisors, LLC"
  },
  "1858789": {
   "shares": 115874,
@@ -12274,11 +12264,6 @@
   "value": 635871,
   "name": "LODESTAR PRIVATE ASSET MANAGEMENT LLC"
  },
- "1963212": {
-  "shares": 3907,
-  "value": 4161214,
-  "name": "Icon Wealth Advisors, LLC"
- },
  "1963355": {
   "shares": 44,
   "value": 46865,
@@ -14104,11 +14089,6 @@
   "value": 429239,
   "name": "BlueChip Wealth Advisors LLC"
  },
- "2016110": {
-  "shares": 7545,
-  "value": 8036373,
-  "name": "Fox Hill Wealth Management"
- },
  "2016209": {
   "shares": 4229,
   "value": 4504350,
@@ -14848,6 +14828,11 @@
   "shares": 2864,
   "value": 2565957,
   "name": "Kera Capital Partners, Inc."
+ },
+ "2040405": {
+  "shares": 180000,
+  "value": 191719800,
+  "name": "Shengqi Capital (Hong Kong) Ltd"
  },
  "2040515": {
   "shares": 808,
@@ -16453,11 +16438,6 @@
   "shares": 44846,
   "value": 47765923,
   "name": "Wedbush Fund Advisers, LLC"
- },
- "2070929": {
-  "shares": 403,
-  "value": 429239,
-  "name": "Kondo Wealth Advisors, Inc."
  },
  "2071170": {
   "shares": 32844,

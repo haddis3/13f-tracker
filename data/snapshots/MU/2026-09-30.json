@@ -1594,6 +1594,11 @@
   "value": 746,
   "name": "COHEN & STEERS, INC.  (CNS)"
  },
+ "1286478": {
+  "shares": 2365,
+  "value": 2518986,
+  "name": "UNITED BANK"
+ },
  "1287618": {
   "shares": 235,
   "value": 250301,
@@ -1853,6 +1858,11 @@
   "shares": 2278,
   "value": 2426321,
   "name": "KNIGHTSBRIDGE ASSET MANAGEMENT, LLC"
+ },
+ "1332905": {
+  "shares": 36566,
+  "value": 38947215,
+  "name": "Curi Capital, LLC"
  },
  "1333792": {
   "shares": 4192,
@@ -2404,11 +2414,6 @@
   "value": 135577588,
   "name": "MEITAV INVESTMENT HOUSE LTD"
  },
- "1398739": {
-  "shares": 193669,
-  "value": 206279,
-  "name": "Employees Retirement System of Texas"
- },
  "1399706": {
   "shares": 28296,
   "value": 30138353,
@@ -2943,6 +2948,11 @@
   "shares": 5141,
   "value": 5476152,
   "name": "Mesirow Financial Investment Management, Inc."
+ },
+ "1469751": {
+  "shares": 15649,
+  "value": 16668012,
+  "name": "RiverFront Investment Group, LLC"
  },
  "1470723": {
   "shares": 15000,
@@ -3488,6 +3498,11 @@
   "shares": 2705,
   "value": 2881092,
   "name": "Redhawk Wealth Advisors, Inc."
+ },
+ "1535845": {
+  "shares": 1158289,
+  "value": 1233705197,
+  "name": "HEALTHCARE OF ONTARIO PENSION PLAN TRUST FUND"
  },
  "1535847": {
   "shares": 211789,
@@ -5309,11 +5324,6 @@
   "value": 238192678,
   "name": "Baird Financial Group, Inc."
  },
- "1649107": {
-  "shares": 49,
-  "value": 52191,
-  "name": "Moisand Fitzgerald Tamayo, LLC"
- },
  "1649147": {
   "shares": 197,
   "value": 210009,
@@ -6459,11 +6469,6 @@
   "value": 88933460,
   "name": "Union Bancaire Privee, UBP SA"
  },
- "1716659": {
-  "shares": 3568,
-  "value": 3800824,
-  "name": "Parisi Gray Wealth Management"
- },
  "1716774": {
   "shares": 761696,
   "value": 811290027,
@@ -6908,6 +6913,11 @@
   "shares": 14,
   "value": 14912,
   "name": "Providence Capital Advisors, LLC"
+ },
+ "1730815": {
+  "shares": 1648,
+  "value": 1755301,
+  "name": "Poehling Capital Management, INC."
  },
  "1730817": {
   "shares": 4512,
@@ -7584,6 +7594,11 @@
   "value": 1497545,
   "name": "Evolution Wealth Advisors, LLC"
  },
+ "1763350": {
+  "shares": 1870,
+  "value": 1992073,
+  "name": "Main Street Financial Solutions, LLC"
+ },
  "1763404": {
   "shares": 2427,
   "value": 2585022,
@@ -7879,11 +7894,6 @@
   "value": 319533,
   "name": "Bay Harbor Wealth Management, LLC"
  },
- "1768095": {
-  "shares": 3688,
-  "value": 3928126,
-  "name": "Meridian Wealth Advisors, LLC"
- },
  "1768099": {
   "shares": 7989,
   "value": 8509164,
@@ -8143,6 +8153,11 @@
   "shares": 5869,
   "value": 6251131,
   "name": "Curated Wealth Partners LLC"
+ },
+ "1781919": {
+  "shares": 12,
+  "value": 12781,
+  "name": "Core Capital Management & Research, inc."
  },
  "1781942": {
   "shares": 793,
@@ -10174,6 +10189,11 @@
   "value": 17582282,
   "name": "Spire Wealth Management"
  },
+ "1858782": {
+  "shares": 1378,
+  "value": 1287319,
+  "name": "Canvas Wealth Advisors, LLC"
+ },
  "1858789": {
   "shares": 115874,
   "value": 123418646,
@@ -10238,6 +10258,11 @@
   "shares": 571,
   "value": 608178,
   "name": "LCM Capital Management Inc"
+ },
+ "1861796": {
+  "shares": 29172,
+  "value": 31071150,
+  "name": "NewEdge Wealth, LLC"
  },
  "1862067": {
   "shares": 4198,
@@ -12264,6 +12289,11 @@
   "value": 635871,
   "name": "LODESTAR PRIVATE ASSET MANAGEMENT LLC"
  },
+ "1963212": {
+  "shares": 3907,
+  "value": 4161214,
+  "name": "Icon Wealth Advisors, LLC"
+ },
  "1963355": {
   "shares": 44,
   "value": 46865,
@@ -12654,11 +12684,6 @@
   "value": 14553663,
   "name": "Polymer Capital Management (HK) LTD"
  },
- "1971029": {
-  "shares": 1568,
-  "value": 1670314,
-  "name": "Werba Rubin Papier Wealth Management"
- },
  "1971427": {
   "shares": 1989,
   "value": 2118461,
@@ -12708,6 +12733,11 @@
   "shares": 254,
   "value": 270538,
   "name": "Resolute Wealth Strategies, LLC"
+ },
+ "1974438": {
+  "shares": 840,
+  "value": 894692,
+  "name": "OneAscent Investment Solutions LLC"
  },
  "1974457": {
   "shares": 1543,
@@ -14089,6 +14119,11 @@
   "value": 429239,
   "name": "BlueChip Wealth Advisors LLC"
  },
+ "2016110": {
+  "shares": 7545,
+  "value": 8036373,
+  "name": "Fox Hill Wealth Management"
+ },
  "2016209": {
   "shares": 4229,
   "value": 4504350,
@@ -14828,11 +14863,6 @@
   "shares": 2864,
   "value": 2565957,
   "name": "Kera Capital Partners, Inc."
- },
- "2040405": {
-  "shares": 180000,
-  "value": 191719800,
-  "name": "Shengqi Capital (Hong Kong) Ltd"
  },
  "2040515": {
   "shares": 808,
@@ -15859,11 +15889,6 @@
   "value": 3196,
   "name": "CHAPMAN FINANCIAL GROUP, LLC"
  },
- "2056591": {
-  "shares": 369,
-  "value": 393026,
-  "name": "STONEHAVEN WEALTH & TAX SOLUTIONS, LLC"
- },
  "2056627": {
   "shares": 1174,
   "value": 1250439,
@@ -16439,6 +16464,11 @@
   "value": 47765923,
   "name": "Wedbush Fund Advisers, LLC"
  },
+ "2070929": {
+  "shares": 403,
+  "value": 429239,
+  "name": "Kondo Wealth Advisors, Inc."
+ },
  "2071170": {
   "shares": 32844,
   "value": 34982473,
@@ -16913,11 +16943,6 @@
   "shares": 205,
   "value": 218326,
   "name": "Berman McAleer LLC"
- },
- "2094379": {
-  "shares": 621392,
-  "value": 661850833,
-  "name": "CAPITOLIS LIQUID GLOBAL MARKETS LLC"
  },
  "2094435": {
   "shares": 853,
@@ -17953,6 +17978,11 @@
   "shares": 2564,
   "value": 2731349,
   "name": "Basecamp Wealth Advisors LLC"
+ },
+ "2115370": {
+  "shares": 644,
+  "value": 686277,
+  "name": "Oakmont Advisory Group, LLC"
  },
  "2115523": {
   "shares": 1117,
@@ -19188,6 +19218,11 @@
   "shares": 632,
   "value": 673608,
   "name": "INVESTMENT MANAGEMENT CORP /VA/ /ADV"
+ },
+ "791191": {
+  "shares": 1126,
+  "value": 964788,
+  "name": "ANDERSON HOAGLAND & CO"
  },
  "791490": {
   "shares": 1600,

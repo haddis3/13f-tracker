@@ -2399,11 +2399,6 @@
   "value": 986518,
   "name": "Waldron Private Wealth LLC"
  },
- "1598186": {
-  "shares": 300,
-  "value": 521967,
-  "name": "Checchi Capital Advisers, LLC"
- },
  "1598550": {
   "shares": 360,
   "value": 626360,
@@ -4269,6 +4264,11 @@
   "value": 1398876,
   "name": "Curated Wealth Partners LLC"
  },
+ "1781919": {
+  "shares": 4,
+  "value": 6960,
+  "name": "Core Capital Management & Research, inc."
+ },
  "1781942": {
   "shares": 142,
   "value": 247065,
@@ -5188,6 +5188,11 @@
   "shares": 486,
   "value": 845587,
   "name": "Hennion & Walsh Asset Management, Inc."
+ },
+ "1861796": {
+  "shares": 11788,
+  "value": 20510397,
+  "name": "NewEdge Wealth, LLC"
  },
  "1862001": {
   "shares": 250,
@@ -8183,6 +8188,11 @@
   "shares": 336,
   "value": 584603,
   "name": "Basecamp Wealth Advisors LLC"
+ },
+ "2115370": {
+  "shares": 26,
+  "value": 45495,
+  "name": "Oakmont Advisory Group, LLC"
  },
  "2116489": {
   "shares": 2100,

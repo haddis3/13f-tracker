@@ -1,18 +1,18 @@
 {
- "generated": "2026-11-30T03:17:55.629047Z",
+ "generated": "2026-12-01T10:32:14.732232Z",
  "quarters": [
   "2026-09-30"
  ],
  "stocks": {
   "SNDK": {
    "name": "SANDISK CORP",
-   "sharesM": 106.4,
+   "sharesM": 106.5,
    "tl": [
     {
      "q": "2026-09-30",
-     "holders": 1865,
-     "valueB": 179.91,
-     "neu": 1865,
+     "holders": 1867,
+     "valueB": 179.93,
+     "neu": 1867,
      "inc": 0,
      "dec": 0,
      "sold": 0
@@ -145,13 +145,13 @@
   },
   "MU": {
    "name": "MICRON TECHNOLOGY",
-   "sharesM": 854.4,
+   "sharesM": 854.6,
    "tl": [
     {
      "q": "2026-09-30",
-     "holders": 4015,
-     "valueB": 880.65,
-     "neu": 4015,
+     "holders": 4022,
+     "valueB": 881.13,
+     "neu": 4022,
      "inc": 0,
      "dec": 0,
      "sold": 0
@@ -290,13 +290,13 @@
   },
   "LITE": {
    "name": "LUMENTUM HLDGS INC",
-   "sharesM": 83.1,
+   "sharesM": 83.2,
    "tl": [
     {
      "q": "2026-09-30",
-     "holders": 1429,
+     "holders": 1433,
      "valueB": 76.66,
-     "neu": 1429,
+     "neu": 1433,
      "inc": 0,
      "dec": 0,
      "sold": 0

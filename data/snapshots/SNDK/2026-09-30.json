@@ -2399,6 +2399,11 @@
   "value": 986518,
   "name": "Waldron Private Wealth LLC"
  },
+ "1598186": {
+  "shares": 300,
+  "value": 521967,
+  "name": "Checchi Capital Advisers, LLC"
+ },
  "1598550": {
   "shares": 360,
   "value": 626360,
@@ -4088,11 +4093,6 @@
   "shares": 20214,
   "value": 35170136,
   "name": "Vanguard Personalized Indexing Management, LLC"
- },
- "1767307": {
-  "shares": 120,
-  "value": 208230,
-  "name": "Robertson Stephens Wealth Management, LLC"
  },
  "1767349": {
   "shares": 10,
@@ -8650,8 +8650,8 @@
   "name": "WESTPAC BANKING CORP  (WBKCY, WEBNF)"
  },
  "720005": {
-  "shares": 88794,
-  "value": 154491996,
+  "shares": 91707,
+  "value": 159560296,
   "name": "RAYMOND JAMES FINANCIAL INC  (RJF)"
  },
  "720672": {
@@ -8833,6 +8833,11 @@
   "shares": 32917,
   "value": 57271959,
   "name": "STRS OHIO"
+ },
+ "821197": {
+  "shares": 1086,
+  "value": 1889521,
+  "name": "JOHNSON INVESTMENT COUNSEL INC"
  },
  "822581": {
   "shares": 5099,

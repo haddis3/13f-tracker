@@ -2944,6 +2944,11 @@
   "value": 441441,
   "name": "Kovack Advisors, Inc."
  },
+ "1728681": {
+  "shares": 373,
+  "value": 362,
+  "name": "SYCOMORE ASSET MANAGEMENT"
+ },
  "1729269": {
   "shares": 1761,
   "value": 1710,
@@ -4484,6 +4489,11 @@
   "value": 6799,
   "name": "Acumen Wealth Advisors, LLC"
  },
+ "1940033": {
+  "shares": 402,
+  "value": 330649,
+  "name": "Plan Group Financial, LLC"
+ },
  "1940917": {
   "shares": 20,
   "value": 19425,
@@ -5248,6 +5258,11 @@
   "shares": 38,
   "value": 36908,
   "name": "Hilltop National Bank"
+ },
+ "2021982": {
+  "shares": 6,
+  "value": 5828,
+  "name": "TWIN CITY PRIVATE WEALTH, LLC"
  },
  "2022028": {
   "shares": 24566,
@@ -6565,8 +6580,8 @@
   "name": "WESTPAC BANKING CORP  (WBKCY, WEBNF)"
  },
  "720005": {
-  "shares": 357300,
-  "value": 347030907,
+  "shares": 363636,
+  "value": 353184810,
   "name": "RAYMOND JAMES FINANCIAL INC  (RJF)"
  },
  "720672": {
@@ -6733,6 +6748,11 @@
   "shares": 37348,
   "value": 36274618,
   "name": "STRS OHIO"
+ },
+ "821197": {
+  "shares": 260,
+  "value": 252528,
+  "name": "JOHNSON INVESTMENT COUNSEL INC"
  },
  "822581": {
   "shares": 1010,

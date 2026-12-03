@@ -1924,11 +1924,6 @@
   "value": 22016568,
   "name": "Mawer Investment Management Ltd."
  },
- "1539041": {
-  "shares": 12805,
-  "value": 22279298,
-  "name": "PICTON MAHONEY ASSET MANAGEMENT"
- },
  "1539204": {
   "shares": 8113,
   "value": 14115756,
@@ -4094,6 +4089,11 @@
   "value": 35170136,
   "name": "Vanguard Personalized Indexing Management, LLC"
  },
+ "1767307": {
+  "shares": 120,
+  "value": 208230,
+  "name": "Robertson Stephens Wealth Management, LLC"
+ },
  "1767349": {
   "shares": 10,
   "value": 17399,
@@ -4743,11 +4743,6 @@
   "shares": 1398,
   "value": 2499191,
   "name": "INTERNATIONAL ASSETS INVESTMENT MANAGEMENT, LLC"
- },
- "1819955": {
-  "shares": 432,
-  "value": 751632,
-  "name": "Intelligence Driven Advisers, LLC"
  },
  "1821336": {
   "shares": 1,
@@ -7988,11 +7983,6 @@
   "shares": 3579,
   "value": 6227066,
   "name": "VMS Asset Management Limited"
- },
- "2107740": {
-  "shares": 190,
-  "value": 330579,
-  "name": "Ponta Wealth Partners, LLC"
  },
  "2108398": {
   "shares": 208,

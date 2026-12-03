@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-02T17:21:10.266146Z",
+ "generated": "2026-12-03T21:28:49.593732Z",
  "quarters": [
   "2026-09-30"
  ],
  "stocks": {
   "SNDK": {
    "name": "SANDISK CORP",
-   "sharesM": 106.5,
+   "sharesM": 106.4,
    "tl": [
     {
      "q": "2026-09-30",
-     "holders": 1868,
-     "valueB": 179.94,
-     "neu": 1868,
+     "holders": 1866,
+     "valueB": 179.92,
+     "neu": 1866,
      "inc": 0,
      "dec": 0,
      "sold": 0
@@ -145,13 +145,13 @@
   },
   "MU": {
    "name": "MICRON TECHNOLOGY",
-   "sharesM": 855.1,
+   "sharesM": 855.4,
    "tl": [
     {
      "q": "2026-09-30",
-     "holders": 4024,
-     "valueB": 881.59,
-     "neu": 4024,
+     "holders": 4027,
+     "valueB": 881.95,
+     "neu": 4027,
      "inc": 0,
      "dec": 0,
      "sold": 0
@@ -294,9 +294,9 @@
    "tl": [
     {
      "q": "2026-09-30",
-     "holders": 1437,
+     "holders": 1436,
      "valueB": 76.67,
-     "neu": 1437,
+     "neu": 1436,
      "inc": 0,
      "dec": 0,
      "sold": 0

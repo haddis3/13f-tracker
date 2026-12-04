@@ -589,11 +589,6 @@
   "value": 6094657,
   "name": "LAZARD ASSET MANAGEMENT LLC"
  },
- "1209324": {
-  "shares": 7,
-  "value": 6799,
-  "name": "COUNTRY TRUST BANK"
- },
  "1214639": {
   "shares": 94399,
   "value": 91685973,
@@ -849,11 +844,6 @@
   "value": 23614,
   "name": "Westend Capital Management, LLC"
  },
- "1332811": {
-  "shares": 461,
-  "value": 447751,
-  "name": "KNIGHTSBRIDGE ASSET MANAGEMENT, LLC"
- },
  "1332905": {
   "shares": 514,
   "value": 498976,
@@ -918,6 +908,11 @@
   "shares": 219,
   "value": 212705,
   "name": "Rathbones Group PLC"
+ },
+ "1352860": {
+  "shares": 90,
+  "value": 87413,
+  "name": "BLUE BELL PRIVATE WEALTH MANAGEMENT, LLC"
  },
  "1353312": {
   "shares": 77890,
@@ -3463,11 +3458,6 @@
   "shares": 214,
   "value": 207850,
   "name": "Carolina Wealth Advisors, LLC"
- },
- "1787258": {
-  "shares": 426,
-  "value": 413757,
-  "name": "Cinctive Capital Management LP"
  },
  "1787663": {
   "shares": 327,

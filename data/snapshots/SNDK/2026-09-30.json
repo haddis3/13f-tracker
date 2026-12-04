@@ -1924,6 +1924,11 @@
   "value": 22016568,
   "name": "Mawer Investment Management Ltd."
  },
+ "1539041": {
+  "shares": 12805,
+  "value": 22279298,
+  "name": "PICTON MAHONEY ASSET MANAGEMENT"
+ },
  "1539204": {
   "shares": 8113,
   "value": 14115756,
@@ -6569,11 +6574,6 @@
   "value": 1241113,
   "name": "Unique Wealth Strategies, LLC"
  },
- "2009886": {
-  "shares": 115,
-  "value": 200087,
-  "name": "Gilliland Jeter Wealth Management LLC"
- },
  "2009890": {
   "shares": 330,
   "value": 574164,
@@ -7983,6 +7983,11 @@
   "shares": 3579,
   "value": 6227066,
   "name": "VMS Asset Management Limited"
+ },
+ "2107740": {
+  "shares": 190,
+  "value": 330579,
+  "name": "Ponta Wealth Partners, LLC"
  },
  "2108398": {
   "shares": 208,

@@ -1974,6 +1974,11 @@
   "value": 7152214,
   "name": "Private Capital Advisors, Inc."
  },
+ "1351731": {
+  "shares": 21,
+  "value": 22367,
+  "name": "WestEnd Advisors, LLC"
+ },
  "1351917": {
   "shares": 638650,
   "value": 680232501,
@@ -2803,11 +2808,6 @@
   "shares": 1135178,
   "value": 1209089440,
   "name": "Ensign Peak Advisors, Inc"
- },
- "1455258": {
-  "shares": 20945,
-  "value": 22308769,
-  "name": "Calamos Wealth Management LLC"
  },
  "1455267": {
   "shares": 4432,
@@ -4443,6 +4443,11 @@
   "shares": 1119,
   "value": 1191878,
   "name": "FAS Wealth Partners, Inc."
+ },
+ "1597099": {
+  "shares": 6185,
+  "value": 6587705,
+  "name": "Somerset Trust Co"
  },
  "1597694": {
   "shares": 400045,
@@ -9644,11 +9649,6 @@
   "value": 854218,
   "name": "Marshall Financial Group, LLC"
  },
- "1841544": {
-  "shares": 3019,
-  "value": 3215878,
-  "name": "Foster Group, Inc."
- },
  "1841766": {
   "shares": 724,
   "value": 771148,
@@ -9723,11 +9723,6 @@
   "shares": 6624,
   "value": 7055289,
   "name": "TKG Advisors, LLC"
- },
- "1843294": {
-  "shares": 14013,
-  "value": 14925386,
-  "name": "Wealth Management Partners, LLC"
  },
  "1843358": {
   "shares": 854,
@@ -11799,6 +11794,11 @@
   "value": 10611708,
   "name": "WealthPlan Investment Management, LLC"
  },
+ "1930301": {
+  "shares": 1400,
+  "value": 1491527,
+  "name": "SUTTON PLACE INVESTORS LLC"
+ },
  "1931041": {
   "shares": 1244,
   "value": 1324997,
@@ -12818,6 +12818,11 @@
   "shares": 433,
   "value": 461264,
   "name": "FISCHER INVESTMENT STRATEGIES, LLC"
+ },
+ "1977465": {
+  "shares": 359,
+  "value": 382423,
+  "name": "BlueStem Wealth Partners, LLC"
  },
  "1977500": {
   "shares": 1213,
@@ -14224,11 +14229,6 @@
   "value": 3242323,
   "name": "Wall Street Financial Group, Inc."
  },
- "2019411": {
-  "shares": 1223,
-  "value": 1302658,
-  "name": "Capstone Wealth Management, LLC"
- },
  "2019663": {
   "shares": 16037,
   "value": 17081663,
@@ -14844,6 +14844,11 @@
   "value": 430304,
   "name": "Martel Wealth Advisors LLC"
  },
+ "2039659": {
+  "shares": 34,
+  "value": 36215,
+  "name": "Seneschal Advisors, LLC"
+ },
  "2039698": {
   "shares": 207,
   "value": 220478,
@@ -15134,6 +15139,11 @@
   "value": 2762903,
   "name": "Fairvoy Private Wealth, LLC"
  },
+ "2046751": {
+  "shares": 60420,
+  "value": 64353946,
+  "name": "Generali Asset Management SPA SGR"
+ },
  "2046822": {
   "shares": 3878,
   "value": 3544996,
@@ -15248,11 +15258,6 @@
   "shares": 794,
   "value": 845697,
   "name": "KEYVANTAGE WEALTH, LLC"
- },
- "2050660": {
-  "shares": 923,
-  "value": 1012921,
-  "name": "VSM Wealth Advisory, LLC"
  },
  "2050972": {
   "shares": 9733,
@@ -15733,11 +15738,6 @@
   "shares": 1999,
   "value": 2129541,
   "name": "Aspire Growth Partners LLC"
- },
- "2055570": {
-  "shares": 1064,
-  "value": 1133345,
-  "name": "Riverbend Wealth Management, LLC"
  },
  "2055574": {
   "shares": 589,
@@ -18343,11 +18343,6 @@
   "shares": 1492,
   "value": 1589144,
   "name": "Essential Partners LLC"
- },
- "2136908": {
-  "shares": 7173,
-  "value": 7640034,
-  "name": "Bellars Harris Wealth Management, LLC"
  },
  "2137372": {
   "shares": 191,

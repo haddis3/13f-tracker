@@ -484,11 +484,6 @@
   "value": 26852,
   "name": "PRAXIS INVESTMENT MANAGEMENT INC"
  },
- "1056827": {
-  "shares": 1800,
-  "value": 1917198,
-  "name": "ARMSTRONG HENRY H ASSOCIATES INC"
- },
  "1056859": {
   "shares": 34811,
   "value": 37077545,
@@ -918,11 +913,6 @@
   "shares": 169818,
   "value": 180875053,
   "name": "GATEWAY INVESTMENT ADVISERS LLC"
- },
- "1114702": {
-  "shares": 4605,
-  "value": 4904832,
-  "name": "MARIETTA INVESTMENT PARTNERS LLC"
  },
  "1115418": {
   "shares": 1978203,
@@ -2809,6 +2799,11 @@
   "value": 1209089440,
   "name": "Ensign Peak Advisors, Inc"
  },
+ "1455258": {
+  "shares": 20945,
+  "value": 22308769,
+  "name": "Calamos Wealth Management LLC"
+ },
  "1455267": {
   "shares": 4432,
   "value": 4720283,
@@ -4054,11 +4049,6 @@
   "value": 9532735,
   "name": "Alpha Family Trust"
  },
- "1569118": {
-  "shares": 76,
-  "value": 80949,
-  "name": "JNBA Financial Advisors"
- },
  "1569119": {
   "shares": 439,
   "value": 467583,
@@ -4378,6 +4368,11 @@
   "shares": 377993,
   "value": 402604124,
   "name": "Retirement Systems of Alabama"
+ },
+ "1593324": {
+  "shares": 86616,
+  "value": 92255567,
+  "name": "Penserra Capital Management LLC"
  },
  "1593387": {
   "shares": 8599,
@@ -5148,6 +5143,11 @@
   "shares": 222182,
   "value": 236648145,
   "name": "NewEdge Advisors, LLC"
+ },
+ "1633674": {
+  "shares": 281,
+  "value": 299296,
+  "name": "AllSquare Wealth Management LLC"
  },
  "1633697": {
   "shares": 15983,
@@ -7049,11 +7049,6 @@
   "value": 11809703,
   "name": "SWS Partners"
  },
- "1731732": {
-  "shares": 2736,
-  "value": 2914553,
-  "name": "Certified Advisory Corp"
- },
  "1731795": {
   "shares": 471,
   "value": 501667,
@@ -8299,11 +8294,6 @@
   "value": 3524449,
   "name": "Aperture Investors, LLC"
  },
- "1787663": {
-  "shares": 2657,
-  "value": 2829997,
-  "name": "RIVERSEDGE ADVISORS, LLC"
- },
  "1788587": {
   "shares": 15868,
   "value": 16901165,
@@ -9144,11 +9134,6 @@
   "value": 71861168,
   "name": "Vise Technologies, Inc."
  },
- "1812103": {
-  "shares": 1257,
-  "value": 1338843,
-  "name": "Rosenberg Matthew Hamilton"
- },
  "1812155": {
   "shares": 205,
   "value": 218348,
@@ -9449,6 +9434,11 @@
   "value": 1062,
   "name": "Jackson Creek Investment Advisors LLC"
  },
+ "1831187": {
+  "shares": 975,
+  "value": 1038053,
+  "name": "44 WEALTH MANAGEMENT LLC"
+ },
  "1831193": {
   "shares": 286,
   "value": 304621,
@@ -9649,6 +9639,11 @@
   "value": 854218,
   "name": "Marshall Financial Group, LLC"
  },
+ "1841544": {
+  "shares": 3019,
+  "value": 3215878,
+  "name": "Foster Group, Inc."
+ },
  "1841766": {
   "shares": 724,
   "value": 771148,
@@ -9723,6 +9718,11 @@
   "shares": 6624,
   "value": 7055289,
   "name": "TKG Advisors, LLC"
+ },
+ "1843294": {
+  "shares": 14013,
+  "value": 14925386,
+  "name": "Wealth Management Partners, LLC"
  },
  "1843358": {
   "shares": 854,
@@ -12189,11 +12189,6 @@
   "value": 1361690,
   "name": "Strategic Investment Solutions, Inc. /IL"
  },
- "1960212": {
-  "shares": 25,
-  "value": 26628,
-  "name": "JDM Financial Group LLC"
- },
  "1960749": {
   "shares": 317,
   "value": 337671,
@@ -12493,11 +12488,6 @@
   "shares": 705,
   "value": 750903,
   "name": "VIAWEALTH, LLC"
- },
- "1965522": {
-  "shares": 273,
-  "value": 290775,
-  "name": "Clifford Group, LLC"
  },
  "1965529": {
   "shares": 495,
@@ -14229,6 +14219,11 @@
   "value": 3242323,
   "name": "Wall Street Financial Group, Inc."
  },
+ "2019411": {
+  "shares": 1223,
+  "value": 1302658,
+  "name": "Capstone Wealth Management, LLC"
+ },
  "2019663": {
   "shares": 16037,
   "value": 17081663,
@@ -15259,6 +15254,11 @@
   "value": 845697,
   "name": "KEYVANTAGE WEALTH, LLC"
  },
+ "2050660": {
+  "shares": 923,
+  "value": 1012921,
+  "name": "VSM Wealth Advisory, LLC"
+ },
  "2050972": {
   "shares": 9733,
   "value": 10366293,
@@ -15739,6 +15739,11 @@
   "value": 2129541,
   "name": "Aspire Growth Partners LLC"
  },
+ "2055570": {
+  "shares": 1064,
+  "value": 1133345,
+  "name": "Riverbend Wealth Management, LLC"
+ },
  "2055574": {
   "shares": 589,
   "value": 627350,
@@ -16204,11 +16209,6 @@
   "value": 397,
   "name": "Cloud Capital Management, LLC"
  },
- "2060765": {
-  "shares": 2260,
-  "value": 2407149,
-  "name": "DSG Capital Advisors, LLC"
- },
  "2061010": {
   "shares": 1543,
   "value": 1643460,
@@ -16433,6 +16433,11 @@
   "shares": 268,
   "value": 288071,
   "name": "BOYUM WEALTH ARCHITECTS LLC"
+ },
+ "2068865": {
+  "shares": 4387,
+  "value": 4672708,
+  "name": "Phillips & Co Advisors, LLC"
  },
  "2069023": {
   "shares": 5573,
@@ -16668,11 +16673,6 @@
   "shares": 2271,
   "value": 2418865,
   "name": "StoryOne LLC"
- },
- "2079661": {
-  "shares": 393,
-  "value": 418923,
-  "name": "Wilkerson Advisory Group LLC"
  },
  "2079687": {
   "shares": 2747,
@@ -18344,6 +18344,11 @@
   "value": 1589144,
   "name": "Essential Partners LLC"
  },
+ "2136908": {
+  "shares": 7173,
+  "value": 7640034,
+  "name": "Bellars Harris Wealth Management, LLC"
+ },
  "2137372": {
   "shares": 191,
   "value": 202984,
@@ -18733,6 +18738,11 @@
   "shares": 1655,
   "value": 1763000,
   "name": "Johnson Dunn Capital Advisors Inc"
+ },
+ "2165604": {
+  "shares": 1469,
+  "value": 1564647,
+  "name": "Equinum, LLC"
  },
  "2166017": {
   "shares": 376,

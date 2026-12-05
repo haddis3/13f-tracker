@@ -2354,6 +2354,11 @@
   "value": 96280293,
   "name": "Retirement Systems of Alabama"
  },
+ "1593324": {
+  "shares": 2264,
+  "value": 3939111,
+  "name": "Penserra Capital Management LLC"
+ },
  "1593387": {
   "shares": 450,
   "value": 782951,
@@ -2518,11 +2523,6 @@
   "shares": 2511,
   "value": 4368863,
   "name": "One Capital Management, LLC"
- },
- "1606609": {
-  "shares": 523,
-  "value": 909962,
-  "name": "Archford Capital Strategies, LLC"
  },
  "1607239": {
   "shares": 3534,
@@ -3188,11 +3188,6 @@
   "shares": 320,
   "value": 556765,
   "name": "Symmetry Investments LP"
- },
- "1692038": {
-  "shares": 231,
-  "value": 401915,
-  "name": "SIMON QUICK ADVISORS, LLC"
  },
  "1692234": {
   "shares": 148421,
@@ -4748,6 +4743,11 @@
   "shares": 1398,
   "value": 2499191,
   "name": "INTERNATIONAL ASSETS INVESTMENT MANAGEMENT, LLC"
+ },
+ "1819955": {
+  "shares": 432,
+  "value": 751632,
+  "name": "Intelligence Driven Advisers, LLC"
  },
  "1821336": {
   "shares": 1,
@@ -6574,6 +6574,11 @@
   "value": 1241113,
   "name": "Unique Wealth Strategies, LLC"
  },
+ "2009886": {
+  "shares": 115,
+  "value": 200087,
+  "name": "Gilliland Jeter Wealth Management LLC"
+ },
  "2009890": {
   "shares": 330,
   "value": 574164,
@@ -7629,6 +7634,11 @@
   "value": 501088,
   "name": "QTR Family Wealth, LLC"
  },
+ "2068865": {
+  "shares": 2048,
+  "value": 3563295,
+  "name": "Phillips & Co Advisors, LLC"
+ },
  "2069023": {
   "shares": 202,
   "value": 351462,
@@ -8468,11 +8478,6 @@
   "shares": 15845,
   "value": 27568558,
   "name": "COMMONWEALTH EQUITY SERVICES, LLC"
- },
- "312348": {
-  "shares": 1815,
-  "value": 3157291,
-  "name": "LOOMIS SAYLES & CO L P"
  },
  "314949": {
   "shares": 3407,

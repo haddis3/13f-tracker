@@ -484,6 +484,11 @@
   "value": 26852,
   "name": "PRAXIS INVESTMENT MANAGEMENT INC"
  },
+ "1056827": {
+  "shares": 1800,
+  "value": 1917198,
+  "name": "ARMSTRONG HENRY H ASSOCIATES INC"
+ },
  "1056859": {
   "shares": 34811,
   "value": 37077545,
@@ -913,6 +918,11 @@
   "shares": 169818,
   "value": 180875053,
   "name": "GATEWAY INVESTMENT ADVISERS LLC"
+ },
+ "1114702": {
+  "shares": 4605,
+  "value": 4904832,
+  "name": "MARIETTA INVESTMENT PARTNERS LLC"
  },
  "1115418": {
   "shares": 1978203,
@@ -4049,6 +4059,11 @@
   "value": 9532735,
   "name": "Alpha Family Trust"
  },
+ "1569118": {
+  "shares": 76,
+  "value": 80949,
+  "name": "JNBA Financial Advisors"
+ },
  "1569119": {
   "shares": 439,
   "value": 467583,
@@ -7049,6 +7064,11 @@
   "value": 11809703,
   "name": "SWS Partners"
  },
+ "1731732": {
+  "shares": 2736,
+  "value": 2914553,
+  "name": "Certified Advisory Corp"
+ },
  "1731795": {
   "shares": 471,
   "value": 501667,
@@ -8294,6 +8314,11 @@
   "value": 3524449,
   "name": "Aperture Investors, LLC"
  },
+ "1787663": {
+  "shares": 2657,
+  "value": 2829997,
+  "name": "RIVERSEDGE ADVISORS, LLC"
+ },
  "1788587": {
   "shares": 15868,
   "value": 16901165,
@@ -9133,6 +9158,11 @@
   "shares": 67468,
   "value": 71861168,
   "name": "Vise Technologies, Inc."
+ },
+ "1812103": {
+  "shares": 1257,
+  "value": 1338843,
+  "name": "Rosenberg Matthew Hamilton"
  },
  "1812155": {
   "shares": 205,
@@ -12189,6 +12219,11 @@
   "value": 1361690,
   "name": "Strategic Investment Solutions, Inc. /IL"
  },
+ "1960212": {
+  "shares": 25,
+  "value": 26628,
+  "name": "JDM Financial Group LLC"
+ },
  "1960749": {
   "shares": 317,
   "value": 337671,
@@ -12488,6 +12523,11 @@
   "shares": 705,
   "value": 750903,
   "name": "VIAWEALTH, LLC"
+ },
+ "1965522": {
+  "shares": 273,
+  "value": 290775,
+  "name": "Clifford Group, LLC"
  },
  "1965529": {
   "shares": 495,
@@ -16209,6 +16249,11 @@
   "value": 397,
   "name": "Cloud Capital Management, LLC"
  },
+ "2060765": {
+  "shares": 2260,
+  "value": 2407149,
+  "name": "DSG Capital Advisors, LLC"
+ },
  "2061010": {
   "shares": 1543,
   "value": 1643460,
@@ -16673,6 +16718,11 @@
   "shares": 2271,
   "value": 2418865,
   "name": "StoryOne LLC"
+ },
+ "2079661": {
+  "shares": 393,
+  "value": 418923,
+  "name": "Wilkerson Advisory Group LLC"
  },
  "2079687": {
   "shares": 2747,

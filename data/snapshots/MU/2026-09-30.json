@@ -13279,6 +13279,11 @@
   "value": 67058264,
   "name": "SAPIENT CAPITAL LLC"
  },
+ "1998892": {
+  "shares": 698,
+  "value": 743447,
+  "name": "ROGCO, LP"
+ },
  "1999346": {
   "shares": 10637,
   "value": 11329575,
@@ -18824,10 +18829,20 @@
   "value": 400481,
   "name": "CAVU Wealth Advisors, LLC"
  },
+ "2169712": {
+  "shares": 13183,
+  "value": 14041211,
+  "name": "Schulmerich & Associates Asset Management, LLC."
+ },
  "2230": {
   "shares": 53200,
   "value": 56663852,
   "name": "ADAMS DIVERSIFIED EQUITY FUND, INC.  (ADX)"
+ },
+ "225816": {
+  "shares": 1890,
+  "value": 2013057,
+  "name": "ROWLANDMILLER & PARTNERS.ADV"
  },
  "275484": {
   "shares": 112256,

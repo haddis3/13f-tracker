@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T09:58:09.743333Z",
+ "generated": "2026-12-15T16:01:31.901038Z",
  "quarters": [
   "2026-09-30"
  ],
@@ -145,13 +145,13 @@
   },
   "MU": {
    "name": "MICRON TECHNOLOGY",
-   "sharesM": 855.6,
+   "sharesM": 855.7,
    "tl": [
     {
      "q": "2026-09-30",
-     "holders": 4047,
-     "valueB": 882.18,
-     "neu": 4047,
+     "holders": 4048,
+     "valueB": 882.19,
+     "neu": 4048,
      "inc": 0,
      "dec": 0,
      "sold": 0
@@ -290,13 +290,13 @@
   },
   "LITE": {
    "name": "LUMENTUM HLDGS INC",
-   "sharesM": 83.2,
+   "sharesM": 83.1,
    "tl": [
     {
      "q": "2026-09-30",
-     "holders": 1442,
-     "valueB": 76.69,
-     "neu": 1442,
+     "holders": 1428,
+     "valueB": 76.62,
+     "neu": 1428,
      "inc": 0,
      "dec": 0,
      "sold": 0
@@ -314,12 +314,6 @@
      "action": "NEW",
      "shares": "167.5K",
      "value": "$162.7M"
-    },
-    {
-     "fund": "Millennium Management LLC",
-     "action": "NEW",
-     "shares": "59.3K",
-     "value": "$57.6M"
     },
     {
      "fund": "Bridgewater Associates, LP",

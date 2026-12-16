@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T16:01:31.901038Z",
+ "generated": "2026-12-16T09:48:49.134934Z",
  "quarters": [
   "2026-09-30"
  ],
@@ -290,13 +290,13 @@
   },
   "LITE": {
    "name": "LUMENTUM HLDGS INC",
-   "sharesM": 83.1,
+   "sharesM": 83.2,
    "tl": [
     {
      "q": "2026-09-30",
-     "holders": 1428,
-     "valueB": 76.62,
-     "neu": 1428,
+     "holders": 1442,
+     "valueB": 76.69,
+     "neu": 1442,
      "inc": 0,
      "dec": 0,
      "sold": 0
@@ -314,6 +314,12 @@
      "action": "NEW",
      "shares": "167.5K",
      "value": "$162.7M"
+    },
+    {
+     "fund": "Millennium Management LLC",
+     "action": "NEW",
+     "shares": "59.3K",
+     "value": "$57.6M"
     },
     {
      "fund": "Bridgewater Associates, LP",

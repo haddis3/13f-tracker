@@ -6464,11 +6464,6 @@
   "value": 44944447,
   "name": "THAMES CAPITAL MANAGEMENT LLC"
  },
- "1714341": {
-  "shares": 650,
-  "value": 692322,
-  "name": "Abbot Financial Management, Inc."
- },
  "1714506": {
   "shares": 324,
   "value": 344815,
@@ -11258,11 +11253,6 @@
   "shares": 1315,
   "value": 1401113,
   "name": "Investment Advisory Group, LLC"
- },
- "1910288": {
-  "shares": 3353,
-  "value": 3570829,
-  "name": "Carolina Financial Advisors, Inc"
  },
  "1910381": {
   "shares": 470,
@@ -17484,11 +17474,6 @@
   "value": 262971,
   "name": "Fullerton Advisors, LLC"
  },
- "2108398": {
-  "shares": 5316,
-  "value": 5662125,
-  "name": "Reflection Asset Management"
- },
  "2108411": {
   "shares": 2000,
   "value": 2130220,
@@ -18848,6 +18833,11 @@
   "shares": 13183,
   "value": 14041211,
   "name": "Schulmerich & Associates Asset Management, LLC."
+ },
+ "2170159": {
+  "shares": 6261,
+  "value": 6668800,
+  "name": "TruAdvisors Financial, LLC"
  },
  "2230": {
   "shares": 53200,

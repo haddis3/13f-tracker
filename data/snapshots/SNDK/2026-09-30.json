@@ -3764,11 +3764,6 @@
   "value": 4254449,
   "name": "Prime Capital Investment Advisors, LLC"
  },
- "1731876": {
-  "shares": 11,
-  "value": 19139,
-  "name": "Steigerwald, Gordon & Koch Inc."
- },
  "1731927": {
   "shares": 130,
   "value": 226186,
@@ -5249,10 +5244,10 @@
   "value": 738233,
   "name": "Keystone Wealth Services, LLC"
  },
- "1868491": {
-  "shares": 243,
-  "value": 422793,
-  "name": "Pinnacle Wealth Management Group, Inc."
+ "1867587": {
+  "shares": 567,
+  "value": 986698,
+  "name": "Invst, LLC"
  },
  "1868872": {
   "shares": 4046,
@@ -7863,6 +7858,11 @@
   "shares": 35327,
   "value": 61465094,
   "name": "CAPITOLIS LIQUID GLOBAL MARKETS LLC"
+ },
+ "2094435": {
+  "shares": 158,
+  "value": 274903,
+  "name": "TRED AVON FAMILY WEALTH, LLC"
  },
  "2095947": {
   "shares": 175,

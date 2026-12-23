@@ -659,11 +659,6 @@
   "value": 102213318,
   "name": "TWO SIGMA INVESTMENTS, LP"
  },
- "1184820": {
-  "shares": 137,
-  "value": 238365,
-  "name": "HOLDERNESS INVESTMENTS CO"
- },
  "1191672": {
   "shares": 75826,
   "value": 131928899,
@@ -1509,11 +1504,6 @@
   "value": 532406,
   "name": "HARBOR INVESTMENT ADVISORY, LLC"
  },
- "1469751": {
-  "shares": 143,
-  "value": 248804,
-  "name": "RiverFront Investment Group, LLC"
- },
  "1470876": {
   "shares": 233,
   "value": 405394,
@@ -2324,11 +2314,6 @@
   "value": 12358439,
   "name": "Vontobel Holding Ltd."
  },
- "1588871": {
-  "shares": 30,
-  "value": 52197,
-  "name": "Oakworth Capital, Inc.  (OAKC)"
- },
  "1589689": {
   "shares": 300,
   "value": 521967,
@@ -2608,6 +2593,11 @@
   "shares": 5428,
   "value": 9444123,
   "name": "Wilshire Advisors LLC"
+ },
+ "1616667": {
+  "shares": 311028,
+  "value": 541154507,
+  "name": "Pacer Advisors, Inc."
  },
  "1619083": {
   "shares": 5000,
@@ -3274,11 +3264,6 @@
   "value": 532406,
   "name": "NORTHWEST WEALTH MANAGEMENT, LLC"
  },
- "1695490": {
-  "shares": 268,
-  "value": 466788,
-  "name": "McAdam, LLC"
- },
  "1695664": {
   "shares": 5,
   "value": 8699,
@@ -3348,11 +3333,6 @@
   "shares": 28667,
   "value": 49916947,
   "name": "Achmea Investment Management B.V."
- },
- "1697850": {
-  "shares": 2389,
-  "value": 4156597,
-  "name": "ICICI Prudential Asset Management Co Ltd"
  },
  "1697856": {
   "shares": 126,
@@ -3639,11 +3619,6 @@
   "value": 783536,
   "name": "Castle Rock Wealth Management, LLC"
  },
- "1727827": {
-  "shares": 117,
-  "value": 203567,
-  "name": "Blueshift Asset Management, LLC"
- },
  "1728121": {
   "shares": 845,
   "value": 1470207,
@@ -3763,6 +3738,11 @@
   "shares": 2445,
   "value": 4254449,
   "name": "Prime Capital Investment Advisors, LLC"
+ },
+ "1731876": {
+  "shares": 11,
+  "value": 19139,
+  "name": "Steigerwald, Gordon & Koch Inc."
  },
  "1731927": {
   "shares": 130,
@@ -4489,11 +4469,6 @@
   "value": 177468,
   "name": "BELLEVUE ASSET MANAGEMENT, LLC"
  },
- "1801720": {
-  "shares": 10,
-  "value": 17399,
-  "name": "Key FInancial Inc"
- },
  "1801868": {
   "shares": 10296,
   "value": 17913908,
@@ -4598,11 +4573,6 @@
   "shares": 222,
   "value": 386263,
   "name": "RMR Wealth Builders"
- },
- "1804329": {
-  "shares": 334,
-  "value": 581554,
-  "name": "Procyon Advisors, LLC"
  },
  "1804785": {
   "shares": 834,
@@ -4979,11 +4949,6 @@
   "value": 3305791,
   "name": "Fractal Investments LLC"
  },
- "1843715": {
-  "shares": 24,
-  "value": 41757,
-  "name": "Latitude Advisors, LLC"
- },
  "1843745": {
   "shares": 58,
   "value": 100915,
@@ -5248,6 +5213,11 @@
   "shares": 567,
   "value": 986698,
   "name": "Invst, LLC"
+ },
+ "1868491": {
+  "shares": 243,
+  "value": 422793,
+  "name": "Pinnacle Wealth Management Group, Inc."
  },
  "1868872": {
   "shares": 4046,
@@ -5908,11 +5878,6 @@
   "shares": 119,
   "value": 207047,
   "name": "Fortitude Family Office, LLC"
- },
- "1950962": {
-  "shares": 2,
-  "value": 3480,
-  "name": "Three Bridge Wealth Advisors, LLC"
  },
  "1951368": {
   "shares": 300,
@@ -6849,11 +6814,6 @@
   "value": 1237062,
   "name": "Central Pacific Bank - Trust Division"
  },
- "2021047": {
-  "shares": 2305,
-  "value": 4009862,
-  "name": "SEEDS INVESTOR LLC"
- },
  "2021232": {
   "shares": 13292,
   "value": 11763991,
@@ -6928,11 +6888,6 @@
   "shares": 7917,
   "value": 13703799,
   "name": "Erste Asset Management GmbH"
- },
- "2024579": {
-  "shares": 40713,
-  "value": 70836142,
-  "name": "Jain Global LLC"
  },
  "2025925": {
   "shares": 2,
@@ -7404,11 +7359,6 @@
   "value": 13489368,
   "name": "Persistent Asset Partners Ltd"
  },
- "2056088": {
-  "shares": 1804,
-  "value": 3138762,
-  "name": "Groupe la Francaise"
- },
  "2056095": {
   "shares": 2704,
   "value": 4704416,
@@ -7638,11 +7588,6 @@
   "shares": 302,
   "value": 522388,
   "name": "Wealth Management Associates, Inc."
- },
- "2067343": {
-  "shares": 13,
-  "value": 22619,
-  "name": "WPG Advisers, LLC"
  },
  "2067581": {
   "shares": 289,
@@ -8039,11 +7984,6 @@
   "value": 375816,
   "name": "Stonebridge Financial Group, LLC / MO"
  },
- "2109205": {
-  "shares": 1,
-  "value": 1740,
-  "name": "McMillan Office, Inc."
- },
  "2109813": {
   "shares": 173,
   "value": 301001,
@@ -8284,11 +8224,6 @@
   "value": 93715695,
   "name": "E20 Capital Ltd"
  },
- "2127823": {
-  "shares": 2462,
-  "value": 4283609,
-  "name": "Emerald Investment Advisers, LLC"
- },
  "2130067": {
   "shares": 149,
   "value": 259244,
@@ -8523,11 +8458,6 @@
   "shares": 3407,
   "value": 382265,
   "name": "GLENMEDE TRUST CO NA"
- },
- "314969": {
-  "shares": 109909,
-  "value": 191230,
-  "name": "NEW YORK STATE TEACHERS RETIREMENT SYSTEM"
  },
  "314984": {
   "shares": 20668,
@@ -8804,11 +8734,6 @@
   "value": 100914,
   "name": "LANARK FINANCIAL, INC."
  },
- "796848": {
-  "shares": 91971,
-  "value": 160019423,
-  "name": "TEACHER RETIREMENT SYSTEM OF TEXAS"
- },
  "800177": {
   "shares": 95910,
   "value": 166872849,
@@ -8843,11 +8768,6 @@
   "shares": 152425,
   "value": 265202733,
   "name": "NEW YORK STATE COMMON RETIREMENT FUND"
- },
- "810384": {
-  "shares": 280,
-  "value": 487169,
-  "name": "JAMES INVESTMENT RESEARCH, INC."
  },
  "812291": {
   "shares": 11921,

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T03:13:18.239830Z",
+ "generated": "2026-12-23T02:03:46.672175Z",
  "quarters": [
   "2026-09-30"
  ],
@@ -10,9 +10,9 @@
    "tl": [
     {
      "q": "2026-09-30",
-     "holders": 1876,
-     "valueB": 179.96,
-     "neu": 1876,
+     "holders": 1860,
+     "valueB": 180.25,
+     "neu": 1860,
      "inc": 0,
      "dec": 0,
      "sold": 0
@@ -145,13 +145,13 @@
   },
   "MU": {
    "name": "MICRON TECHNOLOGY",
-   "sharesM": 855.7,
+   "sharesM": 812.3,
    "tl": [
     {
      "q": "2026-09-30",
-     "holders": 4044,
-     "valueB": 882.19,
-     "neu": 4044,
+     "holders": 3947,
+     "valueB": 852.0,
+     "neu": 3947,
      "inc": 0,
      "dec": 0,
      "sold": 0
@@ -281,9 +281,9 @@
      "chg": "NEW"
     },
     {
-     "fund": "BANK OF AMERICA CORP /DE/  (BAC, BAC-PB, BAC-PE, BAC-PK, BAC-PL, BAC-PM, BAC-PN, BAC-PO, BAC-PP, BAC-PQ, BAC-PS, BML-PG, BML-PL)",
-     "shares": "10.4M",
-     "value": "$11.1B",
+     "fund": "UBS AM, a distinct business unit of UBS ASSET MANAGEMENT AMERICAS LLC",
+     "shares": "10.2M",
+     "value": "$10.9B",
      "chg": "NEW"
     }
    ]
@@ -294,9 +294,9 @@
    "tl": [
     {
      "q": "2026-09-30",
-     "holders": 1442,
-     "valueB": 76.69,
-     "neu": 1442,
+     "holders": 1440,
+     "valueB": 76.66,
+     "neu": 1440,
      "inc": 0,
      "dec": 0,
      "sold": 0

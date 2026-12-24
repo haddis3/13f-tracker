@@ -224,11 +224,6 @@
   "value": 229,
   "name": "GLAZER CAPITAL, LLC"
  },
- "1080107": {
-  "shares": 722,
-  "value": 701250,
-  "name": "D.A. DAVIDSON & CO."
- },
  "1080351": {
   "shares": 10359,
   "value": 10061282,
@@ -1329,6 +1324,11 @@
   "value": 52289725,
   "name": "EXCHANGE TRADED CONCEPTS, LLC"
  },
+ "1457457": {
+  "shares": 329,
+  "value": 319545,
+  "name": "BOLTON SECURITIES CORPORATION"
+ },
  "1461790": {
   "shares": 1045,
   "value": 1014967,
@@ -1804,6 +1804,11 @@
   "value": 308861,
   "name": "ALETHEA CAPITAL MANAGEMENT, LLC"
  },
+ "1550100": {
+  "shares": 41430,
+  "value": 40239302,
+  "name": "Vanguard Investments Australia, Ltd."
+ },
  "1551017": {
   "shares": 76,
   "value": 73816,
@@ -2173,11 +2178,6 @@
   "shares": 24681,
   "value": 23971648,
   "name": "Wilshire Advisors LLC"
- },
- "1616667": {
-  "shares": 11605,
-  "value": 11271472,
-  "name": "Pacer Advisors, Inc."
  },
  "1621225": {
   "shares": 3955,
@@ -3734,6 +3734,11 @@
   "value": 971,
   "name": "Davis Capital Management"
  },
+ "1812090": {
+  "shares": 4375,
+  "value": 4249547,
+  "name": "Vise Technologies, Inc."
+ },
  "1812103": {
   "shares": 6,
   "value": 5828,
@@ -5113,11 +5118,6 @@
   "shares": 573,
   "value": 556532,
   "name": "Darden Wealth Group Inc"
- },
- "2011342": {
-  "shares": 3,
-  "value": 2914,
-  "name": "Private Wealth Management Group, LLC"
  },
  "2011550": {
   "shares": 61,

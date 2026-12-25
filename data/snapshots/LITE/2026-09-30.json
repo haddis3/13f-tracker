@@ -224,6 +224,11 @@
   "value": 229,
   "name": "GLAZER CAPITAL, LLC"
  },
+ "1080107": {
+  "shares": 722,
+  "value": 701250,
+  "name": "D.A. DAVIDSON & CO."
+ },
  "1080351": {
   "shares": 10359,
   "value": 10061282,
@@ -1803,11 +1808,6 @@
   "shares": 318,
   "value": 308861,
   "name": "ALETHEA CAPITAL MANAGEMENT, LLC"
- },
- "1550100": {
-  "shares": 41430,
-  "value": 40239302,
-  "name": "Vanguard Investments Australia, Ltd."
  },
  "1551017": {
   "shares": 76,
@@ -5118,6 +5118,11 @@
   "shares": 573,
   "value": 556532,
   "name": "Darden Wealth Group Inc"
+ },
+ "2011342": {
+  "shares": 3,
+  "value": 2914,
+  "name": "Private Wealth Management Group, LLC"
  },
  "2011550": {
   "shares": 61,

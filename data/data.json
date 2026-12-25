@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-24T02:22:01.003416Z",
+ "generated": "2026-12-25T02:20:30.910263Z",
  "quarters": [
   "2026-09-30"
  ],
  "stocks": {
   "SNDK": {
    "name": "SANDISK CORP",
-   "sharesM": 94.7,
+   "sharesM": 106.7,
    "tl": [
     {
      "q": "2026-09-30",
-     "holders": 1829,
-     "valueB": 159.63,
-     "neu": 1829,
+     "holders": 1862,
+     "valueB": 180.43,
+     "neu": 1862,
      "inc": 0,
      "dec": 0,
      "sold": 0
@@ -70,6 +70,12 @@
      "chg": "NEW"
     },
     {
+     "fund": "STATE STREET CORP  (STT, STT-PG)",
+     "shares": "6.6M",
+     "value": "$11.5B",
+     "chg": "NEW"
+    },
+    {
      "fund": "Invesco Ltd.  (IVZ)",
      "shares": "5.8M",
      "value": "$10.2B",
@@ -100,6 +106,12 @@
      "chg": "NEW"
     },
     {
+     "fund": "JPMORGAN CHASE & CO  (JPM, AMJB, VYLD, JPM-PC, JPM-PD, JPM-PJ, JPM-PK, JPM-PL, JPM-PM)",
+     "shares": "2.2M",
+     "value": "$3.8B",
+     "chg": "NEW"
+    },
+    {
      "fund": "Clear Street Group Inc.",
      "shares": "1.6M",
      "value": "$2.8B",
@@ -124,34 +136,22 @@
      "chg": "NEW"
     },
     {
-     "fund": "CHARLES SCHWAB INVESTMENT MANAGEMENT INC",
-     "shares": "1.0M",
-     "value": "$1.8B",
-     "chg": "NEW"
-    },
-    {
-     "fund": "BANK OF AMERICA CORP /DE/  (BAC, BAC-PB, BAC-PE, BAC-PK, BAC-PL, BAC-PM, BAC-PN, BAC-PO, BAC-PP, BAC-PQ, BAC-PS, BML-PG, BML-PL)",
-     "shares": "999.2K",
-     "value": "$1.7B",
-     "chg": "NEW"
-    },
-    {
-     "fund": "UBS Group AG  (UBS)",
-     "shares": "896.1K",
-     "value": "$1.6B",
+     "fund": "UBS AM, a distinct business unit of UBS ASSET MANAGEMENT AMERICAS LLC",
+     "shares": "1.1M",
+     "value": "$1.9B",
      "chg": "NEW"
     }
    ]
   },
   "MU": {
    "name": "MICRON TECHNOLOGY",
-   "sharesM": 839.8,
+   "sharesM": 749.3,
    "tl": [
     {
      "q": "2026-09-30",
-     "holders": 3953,
-     "valueB": 865.32,
-     "neu": 3953,
+     "holders": 3837,
+     "valueB": 770.62,
+     "neu": 3837,
      "inc": 0,
      "dec": 0,
      "sold": 0
@@ -159,22 +159,16 @@
    ],
    "signals": [
     {
+     "fund": "D. E. Shaw & Co., Inc.",
+     "action": "NEW",
+     "shares": "1.3M",
+     "value": "$1.4B"
+    },
+    {
      "fund": "Renaissance Technologies LLC",
      "action": "NEW",
      "shares": "1.5M",
      "value": "$1.6B"
-    },
-    {
-     "fund": "Millennium Management LLC",
-     "action": "NEW",
-     "shares": "1.2M",
-     "value": "$1.3B"
-    },
-    {
-     "fund": "Bridgewater Associates, LP",
-     "action": "NEW",
-     "shares": "237.1K",
-     "value": "$252.6M"
     },
     {
      "fund": "Citadel Advisors LLC",
@@ -215,12 +209,6 @@
      "chg": "NEW"
     },
     {
-     "fund": "FMR LLC",
-     "shares": "35.5M",
-     "value": "$37.8B",
-     "chg": "NEW"
-    },
-    {
      "fund": "GEODE CAPITAL MANAGEMENT, LLC",
      "shares": "28.2M",
      "value": "$30.0B",
@@ -257,12 +245,6 @@
      "chg": "NEW"
     },
     {
-     "fund": "GOLDMAN SACHS GROUP INC  (GS, GSCE, GS-PA, GS-PC, GS-PD)",
-     "shares": "15.3M",
-     "value": "$16.3B",
-     "chg": "NEW"
-    },
-    {
      "fund": "Capital International Investors",
      "shares": "11.7M",
      "value": "$12.5B",
@@ -275,22 +257,34 @@
      "chg": "NEW"
     },
     {
-     "fund": "BANK OF AMERICA CORP /DE/  (BAC, BAC-PB, BAC-PE, BAC-PK, BAC-PL, BAC-PM, BAC-PN, BAC-PO, BAC-PP, BAC-PQ, BAC-PS, BML-PG, BML-PL)",
-     "shares": "10.4M",
-     "value": "$11.1B",
+     "fund": "UBS AM, a distinct business unit of UBS ASSET MANAGEMENT AMERICAS LLC",
+     "shares": "10.2M",
+     "value": "$10.9B",
+     "chg": "NEW"
+    },
+    {
+     "fund": "CHARLES SCHWAB INVESTMENT MANAGEMENT INC",
+     "shares": "8.2M",
+     "value": "$8.8B",
+     "chg": "NEW"
+    },
+    {
+     "fund": "Amundi",
+     "shares": "7.3M",
+     "value": "$7.8B",
      "chg": "NEW"
     }
    ]
   },
   "LITE": {
    "name": "LUMENTUM HLDGS INC",
-   "sharesM": 83.2,
+   "sharesM": 83.1,
    "tl": [
     {
      "q": "2026-09-30",
-     "holders": 1440,
-     "valueB": 76.69,
-     "neu": 1440,
+     "holders": 1441,
+     "valueB": 76.65,
+     "neu": 1441,
      "inc": 0,
      "dec": 0,
      "sold": 0

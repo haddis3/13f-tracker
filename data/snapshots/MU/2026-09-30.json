@@ -19,11 +19,6 @@
   "value": 3963274,
   "name": "Bell Bank"
  },
- "1002784": {
-  "shares": 161658,
-  "value": 172183552,
-  "name": "SHELTON CAPITAL MANAGEMENT"
- },
  "1003518": {
   "shares": 126074,
   "value": 134282678,
@@ -334,6 +329,11 @@
   "value": 55311162,
   "name": "Nippon Life Global Investors Americas, Inc."
  },
+ "1040197": {
+  "shares": 55706,
+  "value": 59334428,
+  "name": "MAI Capital Management"
+ },
  "1041773": {
   "shares": 245,
   "value": 260952,
@@ -394,6 +394,11 @@
   "value": 150110213,
   "name": "OMERS ADMINISTRATION Corp"
  },
+ "1053994": {
+  "shares": 1170,
+  "value": 1250815,
+  "name": "SANDERS MORRIS HARRIS LLC"
+ },
  "1054074": {
   "shares": 666661,
   "value": 710068,
@@ -408,6 +413,11 @@
   "shares": 1815,
   "value": 1933174,
   "name": "CAPE COD FIVE CENTS SAVINGS BANK"
+ },
+ "1054677": {
+  "shares": 1048,
+  "value": 1116726,
+  "name": "ALBION FINANCIAL GROUP /UT"
  },
  "105495": {
   "shares": 2112,
@@ -443,11 +453,6 @@
   "shares": 1149075,
   "value": 1223839463,
   "name": "TD ASSET MANAGEMENT INC"
- },
- "1056288": {
-  "shares": 596091,
-  "value": 634902790,
-  "name": "FEDERATED HERMES, INC.  (FHI)"
  },
  "1056488": {
   "shares": 1111,
@@ -559,6 +564,11 @@
   "value": 249362636,
   "name": "&PARTNERS"
  },
+ "1071640": {
+  "shares": 47942,
+  "value": 51064,
+  "name": "PARK AVENUE SECURITIES LLC"
+ },
  "10742": {
   "shares": 835,
   "value": 889367,
@@ -608,6 +618,11 @@
   "shares": 3921,
   "value": 4175780,
   "name": "SIGNATURE ESTATE & INVESTMENT ADVISORS LLC"
+ },
+ "1080107": {
+  "shares": 63312,
+  "value": 67434941,
+  "name": "D.A. DAVIDSON & CO."
  },
  "1080166": {
   "shares": 1620,
@@ -699,11 +714,6 @@
   "value": 277994,
   "name": "WULFF, HANSEN & CO."
  },
- "1086483": {
-  "shares": 140128,
-  "value": 149252949,
-  "name": "ZACKS INVESTMENT MANAGEMENT"
- },
  "1086619": {
   "shares": 1163187,
   "value": 1238922106,
@@ -724,10 +734,10 @@
   "value": 132074,
   "name": "BAILLIE GIFFORD & CO"
  },
- "1091370": {
-  "shares": 45521,
-  "value": 48485,
-  "name": "THOROUGHBRED FINANCIAL SERVICES, LLC"
+ "1089877": {
+  "shares": 22437,
+  "value": 23897871,
+  "name": "KEYBANK NATIONAL ASSOCIATION/OH"
  },
  "1091860": {
   "shares": 1392,
@@ -749,11 +759,6 @@
   "value": 344031,
   "name": "NORRIS PERNE & FRENCH LLP/MI"
  },
- "1092903": {
-  "shares": 7565,
-  "value": 8057558,
-  "name": "MOODY NATIONAL BANK TRUST DIVISION"
- },
  "1093219": {
   "shares": 12000,
   "value": 12781320,
@@ -768,11 +773,6 @@
   "shares": 9309,
   "value": 9915109,
   "name": "ZIONS BANCORPORATION, NATIONAL ASSOCIATION /UT/  (ZION, ZIONP)"
- },
- "1094584": {
-  "shares": 426,
-  "value": 453737,
-  "name": "PIN OAK INVESTMENT ADVISORS INC"
  },
  "1096783": {
   "shares": 305,
@@ -889,11 +889,6 @@
   "value": 180875053,
   "name": "GATEWAY INVESTMENT ADVISERS LLC"
  },
- "1114702": {
-  "shares": 4605,
-  "value": 4904832,
-  "name": "MARIETTA INVESTMENT PARTNERS LLC"
- },
  "1115418": {
   "shares": 1978203,
   "value": 2107003640,
@@ -923,11 +918,6 @@
   "shares": 64131,
   "value": 68306109,
   "name": "LOGAN CAPITAL MANAGEMENT INC"
- },
- "1121477": {
-  "shares": 97,
-  "value": 103316,
-  "name": "BOYD WATTERSON ASSET MANAGEMENT LLC/OH"
  },
  "1121914": {
   "shares": 528,
@@ -1009,11 +999,6 @@
   "value": 148055616,
   "name": "PROFUND ADVISORS LLC"
  },
- "1130344": {
-  "shares": 2852,
-  "value": 3037694,
-  "name": "FIRST COMMUNITY TRUST NA"
- },
  "1130787": {
   "shares": 631,
   "value": 671618,
@@ -1043,6 +1028,11 @@
   "shares": 9165,
   "value": 9761733,
   "name": "MONETARY MANAGEMENT GROUP INC"
+ },
+ "1133639": {
+  "shares": 168092,
+  "value": 179036470,
+  "name": "NEW YORK LIFE INVESTMENT MANAGEMENT LLC"
  },
  "1133653": {
   "shares": 338,
@@ -1093,6 +1083,11 @@
   "shares": 3274831,
   "value": 3488055247,
   "name": "COATUE MANAGEMENT LLC"
+ },
+ "1137774": {
+  "shares": 1012440,
+  "value": 1078359969,
+  "name": "PRUDENTIAL FINANCIAL INC  (PFH, PRH, PRS, PRU)"
  },
  "1137881": {
   "shares": 99398,
@@ -1149,6 +1144,11 @@
   "value": 4442862,
   "name": "BLUEFIN CAPITAL MANAGEMENT, LLC"
  },
+ "1144492": {
+  "shares": 10046,
+  "value": 10700095,
+  "name": "Meiji Yasuda Life Insurance Co"
+ },
  "1145020": {
   "shares": 35266,
   "value": 37562169,
@@ -1168,11 +1168,6 @@
   "shares": 6498,
   "value": 6921140,
   "name": "HOLLENCREST CAPITAL MANAGEMENT"
- },
- "1162170": {
-  "shares": 23051,
-  "value": 24551850,
-  "name": "GREENLEAF TRUST"
  },
  "1163648": {
   "shares": 310716,
@@ -1194,15 +1189,20 @@
   "value": 668185,
   "name": "KANAWHA CAPITAL MANAGEMENT LLC"
  },
+ "1164508": {
+  "shares": 2444735,
+  "value": 2603928461,
+  "name": "ARROWSTREET CAPITAL, LIMITED PARTNERSHIP"
+ },
  "1164632": {
   "shares": 6693,
   "value": 7128782,
   "name": "Chesley Taft & Associates LLC"
  },
- "1165002": {
-  "shares": 13352,
-  "value": 14221349,
-  "name": "WESTWOOD HOLDINGS GROUP INC  (WHG)"
+ "1165408": {
+  "shares": 983030,
+  "value": 1047035083,
+  "name": "ADAGE CAPITAL PARTNERS GP, L.L.C."
  },
  "1165805": {
   "shares": 287,
@@ -1234,6 +1234,11 @@
   "value": 355747,
   "name": "WEST BANCORPORATION INC  (WTBA)"
  },
+ "1167557": {
+  "shares": 3835850,
+  "value": 4085601725,
+  "name": "AQR CAPITAL MANAGEMENT LLC"
+ },
  "1170152": {
   "shares": 741,
   "value": 789247,
@@ -1258,6 +1263,11 @@
   "shares": 2216,
   "value": 2360284,
   "name": "CENTRAL BANK & TRUST CO"
+ },
+ "1177206": {
+  "shares": 478311,
+  "value": 509453827,
+  "name": "LOS ANGELES CAPITAL MANAGEMENT LLC"
  },
  "1177244": {
   "shares": 12482,
@@ -1364,15 +1374,20 @@
   "value": 1749976,
   "name": "OXFORD FINANCIAL GROUP, LTD. LLC"
  },
- "1259671": {
-  "shares": 593,
-  "value": 631078,
-  "name": "WBH ADVISORY INC"
+ "1259969": {
+  "shares": 865,
+  "value": 921320,
+  "name": "FARMERS & MERCHANTS INVESTMENTS INC"
  },
  "12600": {
   "shares": 25341,
   "value": 26990893,
   "name": "PRINCIPAL SECURITIES, INC."
+ },
+ "1260824": {
+  "shares": 29877,
+  "value": 31822021,
+  "name": "EVERGREEN CAPITAL MANAGEMENT LLC"
  },
  "1263548": {
   "shares": 40526,
@@ -1409,10 +1424,10 @@
   "value": 554922,
   "name": "Alesco Advisors, LLC, An ESL Co"
  },
- "1272164": {
-  "shares": 358,
-  "value": 381309,
-  "name": "AMERICAN NATIONAL BANK & TRUST"
+ "1273087": {
+  "shares": 1231444,
+  "value": 1311623319,
+  "name": "MILLENNIUM MANAGEMENT LLC"
  },
  "1274173": {
   "shares": 3103257,
@@ -1459,20 +1474,10 @@
   "value": 7736717,
   "name": "PRIVATE TRUST CO NA"
  },
- "1278573": {
-  "shares": 654,
-  "value": 696582,
-  "name": "Destination Wealth Management"
- },
  "1278678": {
   "shares": 7278,
   "value": 7752,
   "name": "DEROY & DEVEREAUX PRIVATE INVESTMENT COUNSEL INC"
- },
- "1280043": {
-  "shares": 4880,
-  "value": 5197737,
-  "name": "SUMMITRY LLC"
  },
  "1280487": {
   "shares": 50092,
@@ -1493,6 +1498,16 @@
   "shares": 25790,
   "value": 27469381,
   "name": "VALUEWORKS LLC"
+ },
+ "1283072": {
+  "shares": 429825,
+  "value": 457810905,
+  "name": "GUGGENHEIM CAPITAL LLC"
+ },
+ "1283718": {
+  "shares": 2720679,
+  "value": 2897822410,
+  "name": "CANADA PENSION PLAN INVESTMENT BOARD"
  },
  "1284208": {
   "shares": 835,
@@ -1529,6 +1544,11 @@
   "value": 62104434,
   "name": "Advisors Asset Management, Inc."
  },
+ "1299351": {
+  "shares": 220,
+  "value": 234324,
+  "name": "Madison Asset Management, LLC"
+ },
  "1301050": {
   "shares": 2295,
   "value": 2444427,
@@ -1553,6 +1573,11 @@
   "shares": 216,
   "value": 230546,
   "name": "ProVise Management Group, LLC"
+ },
+ "1306333": {
+  "shares": 552,
+  "value": 587941,
+  "name": "MOTCO"
  },
  "1307878": {
   "shares": 12046,
@@ -1709,11 +1734,6 @@
   "value": 578355,
   "name": "Polar Asset Management Partners Inc."
  },
- "1327055": {
-  "shares": 1265,
-  "value": 1347365,
-  "name": "Bragg Financial Advisors, Inc"
- },
  "1327944": {
   "shares": 3752,
   "value": 3996292,
@@ -1759,20 +1779,25 @@
   "value": 2426321,
   "name": "KNIGHTSBRIDGE ASSET MANAGEMENT, LLC"
  },
- "1332905": {
-  "shares": 36566,
-  "value": 38947215,
-  "name": "Curi Capital, LLC"
- },
  "1333792": {
   "shares": 4192,
   "value": 4464941,
   "name": "Sky Investment Group LLC"
  },
+ "1333986": {
+  "shares": 44034,
+  "value": 46900894,
+  "name": "Equitable Holdings, Inc.  (EQH, EQH-PA, EQH-PC)"
+ },
  "1335325": {
   "shares": 3056,
   "value": 3254976,
   "name": "HighVista Strategies LLC"
+ },
+ "1335644": {
+  "shares": 87273,
+  "value": 92955230,
+  "name": "SCOTIA CAPITAL INC."
  },
  "1335851": {
   "shares": 1038,
@@ -1794,15 +1819,10 @@
   "value": 6070062,
   "name": "River Road Asset Management, LLC"
  },
- "1341748": {
-  "shares": 257,
-  "value": 273733,
-  "name": "Cypress Capital Group"
- },
- "1342396": {
-  "shares": 2564,
-  "value": 2730942,
-  "name": "FOUNDERS FINANCIAL SECURITIES LLC"
+ "1342857": {
+  "shares": 1735,
+  "value": 1847966,
+  "name": "North Star Investment Management Corp."
  },
  "1344551": {
   "shares": 389924,
@@ -1813,11 +1833,6 @@
   "shares": 1400,
   "value": 1491154,
   "name": "Estabrook Capital Management"
- },
- "1345576": {
-  "shares": 5733,
-  "value": 6106605,
-  "name": "Advisors Capital Management, LLC"
  },
  "1345929": {
   "shares": 95244,
@@ -1849,6 +1864,11 @@
   "value": 1042743,
   "name": "PHILLIPS FINANCIAL MANAGEMENT, LLC"
  },
+ "1350694": {
+  "shares": 237119,
+  "value": 252557818,
+  "name": "Bridgewater Associates, LP"
+ },
  "1350780": {
   "shares": 6715,
   "value": 7152214,
@@ -1863,11 +1883,6 @@
   "shares": 638650,
   "value": 680232501,
   "name": "MENORA MIVTACHIM HOLDINGS LTD."
- },
- "1351991": {
-  "shares": 180513,
-  "value": 192266201,
-  "name": "Rathbones Group PLC"
  },
  "1352187": {
   "shares": 79401,
@@ -1888,16 +1903,6 @@
   "shares": 688,
   "value": 732796,
   "name": "BBR PARTNERS, LLC"
- },
- "1352547": {
-  "shares": 1878,
-  "value": 2000276,
-  "name": "Legacy Private Trust Co."
- },
- "1352662": {
-  "shares": 1084,
-  "value": 1154579,
-  "name": "Grantham, Mayo, Van Otterloo & Co. LLC"
  },
  "1352860": {
   "shares": 563,
@@ -1924,6 +1929,11 @@
   "value": 21243021,
   "name": "Fulcrum Asset Management LLP"
  },
+ "1353570": {
+  "shares": 1299,
+  "value": 1383578,
+  "name": "Campbell & CO Investment Adviser LLC"
+ },
  "1354821": {
   "shares": 1704,
   "value": 1815106,
@@ -1944,15 +1954,30 @@
   "value": 395602091,
   "name": "Weiss Asset Management LP"
  },
+ "1357955": {
+  "shares": 1414904,
+  "value": 1507028398,
+  "name": "ProShare Advisors LLC"
+ },
  "1358828": {
   "shares": 933,
   "value": 993748,
   "name": "Financial Sense Advisors, Inc."
  },
+ "1360533": {
+  "shares": 111199,
+  "value": 118438758,
+  "name": "Orion Porfolio Solutions, LLC"
+ },
  "1360798": {
   "shares": 24098,
   "value": 25666844,
   "name": "BRIGHTON JONES LLC"
+ },
+ "1362033": {
+  "shares": 1988,
+  "value": 2117,
+  "name": "GSA CAPITAL PARTNERS LLP"
  },
  "1362535": {
   "shares": 1114,
@@ -2034,25 +2059,20 @@
   "value": 143209,
   "name": "Clal Insurance Enterprises Holdings Ltd"
  },
- "1378145": {
-  "shares": 294,
-  "value": 318116,
-  "name": "VISION FINANCIAL MARKETS LLC"
- },
  "1378559": {
   "shares": 8120,
   "value": 8648693,
   "name": "First Dallas Securities Inc."
  },
- "1379995": {
-  "shares": 9097,
-  "value": 5971160,
-  "name": "HBK Sorce Advisory LLC"
- },
  "1380137": {
   "shares": 1179,
   "value": 1255,
   "name": "HUNTER ASSOCIATES INVESTMENT MANAGEMENT LLC"
+ },
+ "1380443": {
+  "shares": 3314,
+  "value": 3529775,
+  "name": "Valmark Advisers, Inc."
  },
  "1381296": {
   "shares": 4664,
@@ -2094,11 +2114,6 @@
   "value": 1291978,
   "name": "Ionic Capital Management LLC"
  },
- "1386935": {
-  "shares": 4558,
-  "value": 4854598,
-  "name": "Keel Point, LLC"
- },
  "1387304": {
   "shares": 63125,
   "value": 67234603,
@@ -2123,11 +2138,6 @@
   "shares": 488,
   "value": 520288,
   "name": "Atlas Brown,Inc."
- },
- "1388391": {
-  "shares": 28770,
-  "value": 30643215,
-  "name": "Walleye Trading LLC"
  },
  "1388409": {
   "shares": 1109,
@@ -2158,6 +2168,11 @@
   "shares": 390,
   "value": 415393,
   "name": "Stockman Wealth Management, Inc."
+ },
+ "1389426": {
+  "shares": 2007288,
+  "value": 2137982522,
+  "name": "Rafferty Asset Management, LLC"
  },
  "1389507": {
   "shares": 14835,
@@ -2224,11 +2239,6 @@
   "value": 5029449,
   "name": "Blackstone Inc.  (BX)"
  },
- "1393825": {
-  "shares": 1680,
-  "value": 1789385,
-  "name": "Hudson Bay Capital Management LP"
- },
  "1394096": {
   "shares": 7307,
   "value": 7783152,
@@ -2294,6 +2304,11 @@
   "value": 79884,
   "name": "GHP Investment Advisors, Inc."
  },
+ "1403438": {
+  "shares": 1656601,
+  "value": 1764462609,
+  "name": "LPL Financial LLC"
+ },
  "1404652": {
   "shares": 6148,
   "value": 6548033,
@@ -2353,6 +2368,11 @@
   "shares": 5020,
   "value": 5346852,
   "name": "Capital Investment Counsel, Inc"
+ },
+ "1418773": {
+  "shares": 980575,
+  "value": 1044420234,
+  "name": "Robeco Institutional Asset Management B.V."
  },
  "1419186": {
   "shares": 229879,
@@ -2478,11 +2498,6 @@
   "shares": 23197,
   "value": 24707361,
   "name": "Dana Investment Advisors, Inc."
- },
- "1428793": {
-  "shares": 1467,
-  "value": 1562641,
-  "name": "First Heartland Consultants, Inc."
  },
  "1429390": {
   "shares": 37111,
@@ -2619,6 +2634,16 @@
   "value": 1561452,
   "name": "B & T Capital Management DBA Alpha Capital Management"
  },
+ "1451623": {
+  "shares": 15630,
+  "value": 16647079,
+  "name": "BENJAMIN EDWARDS INC"
+ },
+ "1452765": {
+  "shares": 83309,
+  "value": 88733249,
+  "name": "GTS SECURITIES LLC"
+ },
  "1452861": {
   "shares": 283201,
   "value": 301640217,
@@ -2699,10 +2724,10 @@
   "value": 1590557,
   "name": "PRIVATE CLIENT SERVICES, LLC"
  },
- "1457320": {
-  "shares": 100704,
-  "value": 107260837,
-  "name": "EXCHANGE TRADED CONCEPTS, LLC"
+ "1457457": {
+  "shares": 16476,
+  "value": 17548752,
+  "name": "BOLTON SECURITIES CORPORATION"
  },
  "1461287": {
   "shares": 10971,
@@ -2724,6 +2749,11 @@
   "value": 539361346,
   "name": "HighTower Advisors, LLC"
  },
+ "1463217": {
+  "shares": 39973,
+  "value": 42575697,
+  "name": "UNITED CAPITAL FINANCIAL ADVISORS, LLC"
+ },
  "1463559": {
   "shares": 100000,
   "value": 106511000,
@@ -2744,6 +2774,11 @@
   "value": 740529748,
   "name": "Neuberger Berman Group LLC"
  },
+ "14661": {
+  "shares": 39956,
+  "value": 42557535,
+  "name": "BROWN BROTHERS HARRIMAN & CO"
+ },
  "1466153": {
   "shares": 172909,
   "value": 184167105,
@@ -2753,6 +2788,11 @@
   "shares": 3056632,
   "value": 3255649310,
   "name": "Mitsubishi UFJ Asset Management Co., Ltd."
+ },
+ "1466697": {
+  "shares": 32752,
+  "value": 34884,
+  "name": "FLOW TRADERS U.S. LLC"
  },
  "1468792": {
   "shares": 2941,
@@ -2798,6 +2838,11 @@
   "shares": 9614,
   "value": 10240340,
   "name": "Avidian Wealth Enterprises, LLC"
+ },
+ "14745": {
+  "shares": 497,
+  "value": 529413,
+  "name": "BROWN, LISLE/CUMMINGS, INC."
  },
  "1475045": {
   "shares": 15887,
@@ -2879,6 +2924,11 @@
   "value": 7611276,
   "name": "Supplemental Annuity Collective Trust of NJ"
  },
+ "1483066": {
+  "shares": 364744,
+  "value": 388492482,
+  "name": "State of New Jersey Common Pension Fund D"
+ },
  "1483824": {
   "shares": 180,
   "value": 191920,
@@ -2959,6 +3009,11 @@
   "value": 2073000,
   "name": "Accuvest Global Advisors"
  },
+ "1502149": {
+  "shares": 6004,
+  "value": 6395569,
+  "name": "Transamerica Financial Advisors, LLC"
+ },
  "1504169": {
   "shares": 43291,
   "value": 46109677,
@@ -2983,6 +3038,11 @@
   "shares": 311,
   "value": 331501,
   "name": "Summit Asset Management, LLC"
+ },
+ "1510387": {
+  "shares": 151333,
+  "value": 161186292,
+  "name": "Gotham Asset Management, LLC"
  },
  "1510434": {
   "shares": 21797,
@@ -3023,11 +3083,6 @@
   "shares": 125313,
   "value": 133471805,
   "name": "CAPTRUST FINANCIAL ADVISORS"
- },
- "1512026": {
-  "shares": 2197,
-  "value": 2340099,
-  "name": "SFMG, LLC"
  },
  "1512173": {
   "shares": 11695,
@@ -3224,6 +3279,11 @@
   "value": 472477,
   "name": "Skandinaviska Enskilda Banken AB (publ)"
  },
+ "1535061": {
+  "shares": 20340,
+  "value": 21664337,
+  "name": "Edgestream Partners, L.P."
+ },
  "1535110": {
   "shares": 11481,
   "value": 12228528,
@@ -3244,11 +3304,6 @@
   "value": 7209730,
   "name": "Peregrine Asset Advisers, Inc."
  },
- "1535293": {
-  "shares": 5740,
-  "value": 6113760,
-  "name": "J.Safra Asset Management Corp"
- },
  "1535323": {
   "shares": 1338609,
   "value": 1425765832,
@@ -3268,11 +3323,6 @@
   "shares": 1374,
   "value": 1463461,
   "name": "Twin Tree Management, LP"
- },
- "1535602": {
-  "shares": 70265,
-  "value": 74839954,
-  "name": "BANQUE PICTET & CIE SA"
  },
  "1535611": {
   "shares": 5742,
@@ -3308,6 +3358,11 @@
   "shares": 5795,
   "value": 6165026,
   "name": "Rezny Wealth Management, Inc."
+ },
+ "1535865": {
+  "shares": 40270,
+  "value": 42891879,
+  "name": "Atria Investments, Inc"
  },
  "1535943": {
   "shares": 1052,
@@ -3384,11 +3439,6 @@
   "value": 450430213,
   "name": "Candriam S.C.A."
  },
- "1537191": {
-  "shares": 126700,
-  "value": 134949437,
-  "name": "Louisiana State Employees Retirement System"
- },
  "1537319": {
   "shares": 3542,
   "value": 3886955,
@@ -3419,6 +3469,11 @@
   "value": 3471193,
   "name": "MIRABELLA FINANCIAL SERVICES LLP"
  },
+ "1539041": {
+  "shares": 34458,
+  "value": 36701572,
+  "name": "PICTON MAHONEY ASSET MANAGEMENT"
+ },
  "1539204": {
   "shares": 66498,
   "value": 70827685,
@@ -3428,6 +3483,11 @@
   "shares": 5991,
   "value": 6381074,
   "name": "Family Manage LLC"
+ },
+ "1539948": {
+  "shares": 1972,
+  "value": 2100749,
+  "name": "United Asset Strategies, Inc."
  },
  "1539994": {
   "shares": 243636,
@@ -3489,11 +3549,6 @@
   "value": 250301,
   "name": "Verity & Verity, LLC"
  },
- "1542143": {
-  "shares": 4157,
-  "value": 4427829,
-  "name": "Modera Wealth Management, LLC"
- },
  "1542153": {
   "shares": 383261,
   "value": 408215259,
@@ -3534,11 +3589,6 @@
   "value": 727470,
   "name": "Connective Capital Management, LLC"
  },
- "1544204": {
-  "shares": 34742,
-  "value": 37004052,
-  "name": "Liontrust Investment Partners LLP"
- },
  "1544366": {
   "shares": 619,
   "value": 659429,
@@ -3563,6 +3613,11 @@
   "shares": 3446,
   "value": 3670369,
   "name": "Mitsubishi UFJ Morgan Stanley Securities Co., Ltd."
+ },
+ "1546007": {
+  "shares": 2805455,
+  "value": 2988118175,
+  "name": "Assenagon Asset Management S.A."
  },
  "1546587": {
   "shares": 3080,
@@ -3589,6 +3644,11 @@
   "value": 103935565,
   "name": "Livforsakringsbolaget Skandia, Omsesidigt"
  },
+ "1548392": {
+  "shares": 171695,
+  "value": 182874061,
+  "name": "Utah Retirement Systems"
+ },
  "1549042": {
   "shares": 3303,
   "value": 3518156,
@@ -3613,6 +3673,16 @@
   "shares": 3559,
   "value": 3790727,
   "name": "Goelzer Investment Management, Inc."
+ },
+ "1550100": {
+  "shares": 604175,
+  "value": 643512834,
+  "name": "Vanguard Investments Australia, Ltd."
+ },
+ "1551017": {
+  "shares": 10694,
+  "value": 11390286,
+  "name": "TD PRIVATE CLIENT WEALTH LLC"
  },
  "1551727": {
   "shares": 227,
@@ -3679,10 +3749,10 @@
   "value": 8315893,
   "name": "Bluespring Wealth Management, LLC"
  },
- "1559789": {
-  "shares": 2805,
-  "value": 2987741,
-  "name": "Regal Investment Advisors LLC"
+ "1558481": {
+  "shares": 318534,
+  "value": 339273749,
+  "name": "Arizona State Retirement System"
  },
  "1560717": {
   "shares": 136831,
@@ -3703,6 +3773,11 @@
   "shares": 11704497,
   "value": 12466572383,
   "name": "Capital International Investors"
+ },
+ "1563525": {
+  "shares": 25289,
+  "value": 22192025,
+  "name": "Chicago Partners Investment Group LLC"
  },
  "1563634": {
   "shares": 672,
@@ -3754,6 +3829,11 @@
   "value": 378114,
   "name": "Bolthouse Investments, LLC"
  },
+ "1567755": {
+  "shares": 100280,
+  "value": 106810212,
+  "name": "Private Advisor Group, LLC"
+ },
  "1567889": {
   "shares": 1153,
   "value": 1228072,
@@ -3763,6 +3843,16 @@
   "shares": 232,
   "value": 246573,
   "name": "Colonial Trust Advisors"
+ },
+ "1568068": {
+  "shares": 3582,
+  "value": 3815607,
+  "name": "JFS WEALTH ADVISORS, LLC"
+ },
+ "1568132": {
+  "shares": 563,
+  "value": 599657,
+  "name": "Financial Management Professionals, Inc."
  },
  "1568235": {
   "shares": 2915,
@@ -3814,6 +3904,11 @@
   "value": 400481,
   "name": "Advocacy Wealth Management, LLC"
  },
+ "1569518": {
+  "shares": 11367,
+  "value": 12107105,
+  "name": "Kintegral Advisory, LLC"
+ },
  "1569579": {
   "shares": 8766,
   "value": 9336754,
@@ -3833,16 +3928,6 @@
   "shares": 2238,
   "value": 2383283,
   "name": "Bernicke Wealth Management, Ltd."
- },
- "1571556": {
-  "shares": 5085,
-  "value": 5416035,
-  "name": "Pure Financial Advisors, LLC"
- },
- "1572748": {
-  "shares": 1012,
-  "value": 1077891,
-  "name": "Marathon Trading Investment Management LLC"
  },
  "1572838": {
   "shares": 39408,
@@ -3954,6 +4039,11 @@
   "value": 28959102,
   "name": "NAPLES GLOBAL ADVISORS, LLC"
  },
+ "1582202": {
+  "shares": 3089100,
+  "value": 3290231301,
+  "name": "Swiss National Bank"
+ },
  "1582732": {
   "shares": 8490,
   "value": 9043123,
@@ -3989,10 +4079,20 @@
   "value": 3204022,
   "name": "Winch Advisory Services, LLC"
  },
+ "1585859": {
+  "shares": 14176,
+  "value": 15099365,
+  "name": "COMPOSITION WEALTH, LLC"
+ },
  "1586052": {
   "shares": 559,
   "value": 594873,
   "name": "Focused Wealth Management, Inc"
+ },
+ "1586767": {
+  "shares": 78195,
+  "value": 83286035,
+  "name": "Arax Advisory Partners"
  },
  "1587192": {
   "shares": 25526,
@@ -4008,6 +4108,11 @@
   "shares": 200407,
   "value": 214182977,
   "name": "USS Investment Management Ltd"
+ },
+ "1587973": {
+  "shares": 381356,
+  "value": 406186090,
+  "name": "State of Tennessee, Department of Treasury"
  },
  "1588340": {
   "shares": 374904,
@@ -4108,11 +4213,6 @@
   "shares": 365,
   "value": 388765,
   "name": "Coronation Fund Managers Ltd."
- },
- "1594916": {
-  "shares": 48499,
-  "value": 51656771,
-  "name": "Metis Global Partners, LLC"
  },
  "1595082": {
   "shares": 40000,
@@ -4279,6 +4379,16 @@
   "value": 636936,
   "name": "Holt Capital Advisors, L.L.C. dba Holt Capital Partners, L.P."
  },
+ "1599868": {
+  "shares": 15877,
+  "value": 16911182,
+  "name": "Avior Wealth Management, LLC"
+ },
+ "1599900": {
+  "shares": 55446,
+  "value": 59055437,
+  "name": "Sequoia Financial Advisors, LLC"
+ },
  "1600035": {
   "shares": 740,
   "value": 788373,
@@ -4318,6 +4428,11 @@
   "shares": 4548,
   "value": 2985371,
   "name": "Bridgewater Advisors Inc."
+ },
+ "1600403": {
+  "shares": 64,
+  "value": 70,
+  "name": "CKW FINANCIAL GROUP"
  },
  "1600999": {
   "shares": 26248,
@@ -4424,6 +4539,11 @@
   "value": 5085614,
   "name": "Fort Sheridan Advisors LLC"
  },
+ "1607239": {
+  "shares": 19976,
+  "value": 21276784,
+  "name": "Moors & Cabot, Inc."
+ },
  "1607355": {
   "shares": 500,
   "value": 532555,
@@ -4459,11 +4579,6 @@
   "value": 10381315,
   "name": "Caprock Group, LLC"
  },
- "1610880": {
-  "shares": 205,
-  "value": 218348,
-  "name": "BlueCrest Capital Management Ltd"
- },
  "1611518": {
   "shares": 2564,
   "value": 2730942,
@@ -4478,6 +4593,21 @@
   "shares": 17533,
   "value": 18675622,
   "name": "BTC Capital Management, Inc."
+ },
+ "1612063": {
+  "shares": 7760,
+  "value": 8265254,
+  "name": "WINTON GROUP Ltd"
+ },
+ "1612865": {
+  "shares": 48234,
+  "value": 51374955,
+  "name": "Stratos Wealth Partners, LTD."
+ },
+ "1613331": {
+  "shares": 5338,
+  "value": 5492820,
+  "name": "Fragasso Financial Advisors Inc"
  },
  "1615423": {
   "shares": 56992,
@@ -4503,6 +4633,11 @@
   "shares": 247733,
   "value": 263862635,
   "name": "Wilshire Advisors LLC"
+ },
+ "1616667": {
+  "shares": 322135,
+  "value": 343109210,
+  "name": "Pacer Advisors, Inc."
  },
  "1619083": {
   "shares": 10000,
@@ -4564,6 +4699,11 @@
   "value": 858479,
   "name": "PLIMOTH TRUST CO LLC"
  },
+ "1624510": {
+  "shares": 1072,
+  "value": 1142011,
+  "name": "FINANCIAL CONSULATE, INC"
+ },
  "1624758": {
   "shares": 4249,
   "value": 4525652,
@@ -4604,6 +4744,11 @@
   "value": 27693,
   "name": "PALLADIEM, LLC"
  },
+ "1629649": {
+  "shares": 19336,
+  "value": 20594967,
+  "name": "NORTHWESTERN MUTUAL INVESTMENT MANAGEMENT COMPANY, LLC"
+ },
  "1629931": {
   "shares": 13771,
   "value": 14667661,
@@ -4633,6 +4778,11 @@
   "shares": 58550,
   "value": 62362191,
   "name": "Credit Capital Investments LLC"
+ },
+ "1631353": {
+  "shares": 4856,
+  "value": 5172460,
+  "name": "Dakota Wealth Management"
  },
  "1631408": {
   "shares": 750,
@@ -4669,11 +4819,6 @@
   "value": 2669416,
   "name": "NorthRock Partners, LLC"
  },
- "1632105": {
-  "shares": 1484,
-  "value": 1580770,
-  "name": "MITCHELL MCLEOD PUGH & WILLIAMS INC"
- },
  "1632187": {
   "shares": 478,
   "value": 509117,
@@ -4698,6 +4843,11 @@
   "shares": 10,
   "value": 10651,
   "name": "Eukles Asset Management"
+ },
+ "1632554": {
+  "shares": 2175,
+  "value": 2316538,
+  "name": "Trust Co"
  },
  "1632801": {
   "shares": 3605,
@@ -4744,15 +4894,15 @@
   "value": 1236592,
   "name": "Wealthquest Corp"
  },
+ "1632972": {
+  "shares": 570291,
+  "value": 565158206,
+  "name": "WEALTH ENHANCEMENT ADVISORY SERVICES, LLC"
+ },
  "1633037": {
   "shares": 5797,
   "value": 6175289,
   "name": "Rehmann Capital Advisory Group"
- },
- "1633046": {
-  "shares": 252,
-  "value": 268408,
-  "name": "Maven Securities LTD"
  },
  "1633207": {
   "shares": 1143,
@@ -4814,11 +4964,6 @@
   "value": 17023723,
   "name": "Sowell Financial Services LLC"
  },
- "1633901": {
-  "shares": 3761,
-  "value": 4006,
-  "name": "Betterment LLC"
- },
  "1634149": {
   "shares": 12371,
   "value": 13176476,
@@ -4853,11 +4998,6 @@
   "shares": 4700,
   "value": 5006017,
   "name": "Covea Finance"
- },
- "1637460": {
-  "shares": 513185,
-  "value": 546598476,
-  "name": "Man Group plc"
  },
  "1637541": {
   "shares": 330585,
@@ -4949,6 +5089,11 @@
   "value": 239016029,
   "name": "WILLIAM BLAIR INVESTMENT MANAGEMENT, LLC"
  },
+ "1645382": {
+  "shares": 12150,
+  "value": 12941106,
+  "name": "MISSION WEALTH MANAGEMENT, LP"
+ },
  "1645890": {
   "shares": 3380,
   "value": 3600072,
@@ -4993,6 +5138,11 @@
   "shares": 2027,
   "value": 2159031,
   "name": "Prostatis Group LLC"
+ },
+ "1649451": {
+  "shares": 85792,
+  "value": 91377965,
+  "name": "KESTRA PRIVATE WEALTH SERVICES, LLC"
  },
  "1649647": {
   "shares": 26760,
@@ -5078,6 +5228,11 @@
   "shares": 4019,
   "value": 3095991,
   "name": "Proficio Capital Partners LLC"
+ },
+ "1654599": {
+  "shares": 2021,
+  "value": 2153103,
+  "name": "BEACON INVESTMENT ADVISORY SERVICES, INC."
  },
  "1654847": {
   "shares": 16346,
@@ -5424,15 +5579,15 @@
   "value": 38234087,
   "name": "Phoenix Financial Ltd."
  },
+ "1680208": {
+  "shares": 2360280,
+  "value": 2513957831,
+  "name": "VANGUARD ASSET MANAGEMENT, Ltd"
+ },
  "1680493": {
   "shares": 2261,
   "value": 2408146,
   "name": "Mirabaud Asset Management Ltd"
- },
- "1680613": {
-  "shares": 9507,
-  "value": 10126166,
-  "name": "Almanack Investment Partners, LLC."
  },
  "1681490": {
   "shares": 425,
@@ -5448,11 +5603,6 @@
   "shares": 13260,
   "value": 14123102,
   "name": "Wealthcare Advisory Partners LLC"
- },
- "1685676": {
-  "shares": 643149,
-  "value": 685024431,
-  "name": "STOREBRAND ASSET MANAGEMENT AS"
  },
  "1686242": {
   "shares": 58463,
@@ -5489,11 +5639,6 @@
   "value": 6157401,
   "name": "JT Stratford LLC"
  },
- "1689144": {
-  "shares": 6397,
-  "value": 6813509,
-  "name": "Legacy Bridge, LLC"
- },
  "1689232": {
   "shares": 194,
   "value": 206631,
@@ -5504,10 +5649,25 @@
   "value": 9841939,
   "name": "HMS Capital Management, LLC"
  },
+ "1689646": {
+  "shares": 7314,
+  "value": 7790385,
+  "name": "Jacobi Capital Management LLC"
+ },
+ "1689829": {
+  "shares": 1086,
+  "value": 1156246,
+  "name": "Connecticut Wealth Management, LLC"
+ },
  "1690010": {
   "shares": 23185,
   "value": 24694288,
   "name": "Parallel Advisors, LLC"
+ },
+ "1690370": {
+  "shares": 26269,
+  "value": 27979725,
+  "name": "OneDigital Investment Advisors LLC"
  },
  "1690531": {
   "shares": 1773,
@@ -5629,11 +5789,6 @@
   "value": 212609,
   "name": "RB Capital Management, LLC"
  },
- "1695664": {
-  "shares": 15,
-  "value": 15977,
-  "name": "Mascoma Wealth Management LLC"
- },
  "1696136": {
   "shares": 1341,
   "value": 1428346,
@@ -5664,6 +5819,11 @@
   "value": 234324,
   "name": "Radnor Capital Management, LLC"
  },
+ "1696899": {
+  "shares": 49153,
+  "value": 49737174,
+  "name": "Independent Advisor Alliance"
+ },
  "1697110": {
   "shares": 669,
   "value": 712208,
@@ -5678,6 +5838,16 @@
   "shares": 13083,
   "value": 13934834,
   "name": "Aristotle Atlantic Partners, LLC"
+ },
+ "1697274": {
+  "shares": 122,
+  "value": 129943,
+  "name": "NVWM, LLC"
+ },
+ "1697300": {
+  "shares": 46937,
+  "value": 49993286,
+  "name": "Meridian Wealth Management, LLC"
  },
  "1697303": {
   "shares": 415,
@@ -5723,6 +5893,11 @@
   "shares": 56681,
   "value": 60371500,
   "name": "Daiichi Life Insurance Co., Ltd."
+ },
+ "1697765": {
+  "shares": 203093,
+  "value": 216487780,
+  "name": "Achmea Investment Management B.V."
  },
  "1697791": {
   "shares": 2716,
@@ -5814,11 +5989,6 @@
   "value": 1083374,
   "name": "Bryn Mawr Trust Advisors, LLC"
  },
- "1700574": {
-  "shares": 71514,
-  "value": 76170277,
-  "name": "Holocene Advisors, LP"
- },
  "1701132": {
   "shares": 652,
   "value": 693976,
@@ -5848,6 +6018,11 @@
   "shares": 8468,
   "value": 9019352,
   "name": "Arjuna Capital"
+ },
+ "1703383": {
+  "shares": 553,
+  "value": 589006,
+  "name": "Pinnacle Bancorp, Inc."
  },
  "1703496": {
   "shares": 1015,
@@ -5934,6 +6109,11 @@
   "value": 4964646,
   "name": "Stratos Wealth Advisors, LLC"
  },
+ "1707206": {
+  "shares": 7680,
+  "value": 8180154,
+  "name": "Stratos Investment Management, LLC"
+ },
  "1707856": {
   "shares": 393,
   "value": 418588,
@@ -6019,6 +6199,11 @@
   "value": 4409614,
   "name": "Crescent Grove Advisors, LLC"
  },
+ "1713662": {
+  "shares": 30217,
+  "value": 32439550,
+  "name": "AlphaCore Capital LLC"
+ },
  "1713735": {
   "shares": 2537,
   "value": 2702184,
@@ -6069,6 +6254,11 @@
   "value": 113967,
   "name": "Ninepoint Partners LP"
  },
+ "1715740": {
+  "shares": 21052,
+  "value": 22422801,
+  "name": "Bogart Wealth, LLC"
+ },
  "1716607": {
   "shares": 87738,
   "value": 88933460,
@@ -6088,6 +6278,11 @@
   "shares": 16230,
   "value": 17286626,
   "name": "Slow Capital, Inc."
+ },
+ "1717443": {
+  "shares": 480005,
+  "value": 511258125,
+  "name": "KLP KAPITALFORVALTNING AS"
  },
  "1717658": {
   "shares": 1068,
@@ -6119,11 +6314,6 @@
   "value": 33913385,
   "name": "Verdence Capital Advisors LLC"
  },
- "1719739": {
-  "shares": 5,
-  "value": 5326,
-  "name": "Security National Bank"
- },
  "1720292": {
   "shares": 204,
   "value": 217282,
@@ -6143,6 +6333,11 @@
   "shares": 26364,
   "value": 28080560,
   "name": "Truxt Investmentos Ltda."
+ },
+ "1721242": {
+  "shares": 15031,
+  "value": 16011407,
+  "name": "Belpointe Asset Management LLC"
  },
  "1721527": {
   "shares": 2533,
@@ -6173,6 +6368,11 @@
   "shares": 6364,
   "value": 6778786,
   "name": "Trilogy Capital Inc."
+ },
+ "1722641": {
+  "shares": 11851,
+  "value": 12622378,
+  "name": "Valeo Financial Advisors, LLC"
  },
  "1723115": {
   "shares": 1383,
@@ -6254,11 +6454,6 @@
   "value": 4376023,
   "name": "Pinnacle Wealth Planning Services, Inc."
  },
- "1727336": {
-  "shares": 2484,
-  "value": 2645733,
-  "name": "First Command Advisory Services, Inc."
- },
  "1727342": {
   "shares": 272,
   "value": 289219,
@@ -6283,6 +6478,11 @@
   "shares": 4373,
   "value": 4571948,
   "name": "Castle Rock Wealth Management, LLC"
+ },
+ "1727783": {
+  "shares": 4680,
+  "value": 4984714,
+  "name": "Neo Ivy Capital Management"
  },
  "1727917": {
   "shares": 1583,
@@ -6328,11 +6528,6 @@
   "shares": 8215,
   "value": 8750177,
   "name": "Gryphon Financial Partners LLC"
- },
- "1729254": {
-  "shares": 24,
-  "value": 25563,
-  "name": "Front Row Advisors LLC"
  },
  "1729269": {
   "shares": 1800,
@@ -6384,6 +6579,11 @@
   "value": 396221,
   "name": "Strategic Family Wealth Counselors, L.L.C."
  },
+ "1729829": {
+  "shares": 877488,
+  "value": 934721045,
+  "name": "Qube Research & Technologies Ltd"
+ },
  "1729847": {
   "shares": 767,
   "value": 816939,
@@ -6403,11 +6603,6 @@
   "shares": 295,
   "value": 314207,
   "name": "Cypress Capital, LLC"
- },
- "1729985": {
-  "shares": 8791,
-  "value": 9363355,
-  "name": "Virtue Capital Management, LLC"
  },
  "1730033": {
   "shares": 1348,
@@ -6438,11 +6633,6 @@
   "shares": 4915,
   "value": 5235016,
   "name": "Ballast, Inc."
- },
- "1730479": {
-  "shares": 6299,
-  "value": 6709128,
-  "name": "Independence Bank of Kentucky"
  },
  "1730511": {
   "shares": 379,
@@ -6478,6 +6668,11 @@
   "shares": 141,
   "value": 150181,
   "name": "Investors Research Corp"
+ },
+ "1730765": {
+  "shares": 2505,
+  "value": 2668574,
+  "name": "Triumph Capital Management"
  },
  "1730769": {
   "shares": 369,
@@ -6619,11 +6814,6 @@
   "value": 11809703,
   "name": "SWS Partners"
  },
- "1731732": {
-  "shares": 2736,
-  "value": 2914553,
-  "name": "Certified Advisory Corp"
- },
  "1731795": {
   "shares": 471,
   "value": 501667,
@@ -6653,11 +6843,6 @@
   "shares": 1199,
   "value": 1278,
   "name": "Q3 Asset Management"
- },
- "1733082": {
-  "shares": 2083,
-  "value": 2218386,
-  "name": "Rossmore Private Capital"
  },
  "1733173": {
   "shares": 31555,
@@ -6794,15 +6979,15 @@
   "value": 410485492,
   "name": "Rockefeller Capital Management L.P."
  },
+ "1739728": {
+  "shares": 21608,
+  "value": 23015125,
+  "name": "CreativeOne Wealth, LLC"
+ },
  "1739877": {
   "shares": 97057,
   "value": 103376382,
   "name": "Elo Mutual Pension Insurance Co"
- },
- "1740053": {
-  "shares": 10820,
-  "value": 11523986,
-  "name": "Chicago Capital, LLC"
  },
  "1740839": {
   "shares": 5876,
@@ -6894,11 +7079,6 @@
   "value": 10651,
   "name": "CloudAlpha Capital Management Limited/Hong Kong"
  },
- "1745981": {
-  "shares": 568394,
-  "value": 605402133,
-  "name": "WORLDQUANT MILLENNIUM ADVISORS LLC"
- },
  "1747799": {
   "shares": 973,
   "value": 1036352,
@@ -6949,10 +7129,10 @@
   "value": 26188925,
   "name": "Impax Asset Management Group plc"
  },
- "1750405": {
-  "shares": 5781,
-  "value": 6157015,
-  "name": "Truvestments Capital LLC"
+ "1750086": {
+  "shares": 1571,
+  "value": 1673307,
+  "name": "HHM Wealth Advisors, LLC"
  },
  "1750852": {
   "shares": 1605,
@@ -7064,6 +7244,11 @@
   "value": 2152587,
   "name": "Financial & Tax Architects, LLC"
  },
+ "1758720": {
+  "shares": 58040,
+  "value": 61818984,
+  "name": "Walleye Capital LLC"
+ },
  "1759236": {
   "shares": 1611,
   "value": 1715892,
@@ -7099,16 +7284,6 @@
   "value": 430304,
   "name": "Global Strategic Investment Solutions, LLC"
  },
- "1760145": {
-  "shares": 100,
-  "value": 106511,
-  "name": "Costello Asset Management, INC"
- },
- "1760398": {
-  "shares": 686,
-  "value": 730665,
-  "name": "WELLINGTON-ALTUS USA INC."
- },
  "1760540": {
   "shares": 5568,
   "value": 5926227,
@@ -7123,6 +7298,11 @@
   "shares": 40841,
   "value": 43500902,
   "name": "Cresset Asset Management, LLC"
+ },
+ "1761054": {
+  "shares": 545418,
+  "value": 580930,
+  "name": "Treasurer of the State of North Carolina"
  },
  "1761755": {
   "shares": 9986,
@@ -7139,11 +7319,6 @@
   "value": 1065110,
   "name": "MBM WEALTH CONSULTANTS, LLC"
  },
- "1762716": {
-  "shares": 112,
-  "value": 119292,
-  "name": "BURKETT FINANCIAL SERVICES, LLC"
- },
  "1762718": {
   "shares": 90897,
   "value": 96814474,
@@ -7158,11 +7333,6 @@
   "shares": 1406,
   "value": 1497545,
   "name": "Evolution Wealth Advisors, LLC"
- },
- "1763350": {
-  "shares": 1870,
-  "value": 1992073,
-  "name": "Main Street Financial Solutions, LLC"
  },
  "1763404": {
   "shares": 2427,
@@ -7183,6 +7353,11 @@
   "shares": 2264,
   "value": 2412126,
   "name": "Claro Advisors Inc."
+ },
+ "1764387": {
+  "shares": 39810,
+  "value": 42402148,
+  "name": "Apollon Wealth Management, LLC"
  },
  "1764581": {
   "shares": 698,
@@ -7269,15 +7444,15 @@
   "value": 372788,
   "name": "TRUEFG, LLC"
  },
+ "1766156": {
+  "shares": 521,
+  "value": 554922,
+  "name": "Salomon & Ludwin, LLC"
+ },
  "1766157": {
   "shares": 3802,
   "value": 4049557,
   "name": "Sargent Investment Group, LLC"
- },
- "1766228": {
-  "shares": 2305,
-  "value": 2455548,
-  "name": "Legacy Capital Wealth Partners, LLC"
  },
  "1766509": {
   "shares": 6543,
@@ -7289,10 +7464,10 @@
   "value": 439890,
   "name": "RHS Financial, LLC"
  },
- "1766564": {
-  "shares": 19621,
-  "value": 20898928,
-  "name": "Trivium Point Advisory, LLC"
+ "1766530": {
+  "shares": 13665,
+  "value": 14555714,
+  "name": "Gladstone Institutional Advisory LLC"
  },
  "1766791": {
   "shares": 569,
@@ -7309,6 +7484,11 @@
   "value": 2919343,
   "name": "CARY STREET PARTNERS INVESTMENT ADVISORY LLC"
  },
+ "1767062": {
+  "shares": 700,
+  "value": 745577,
+  "name": "Hobart Private Capital, LLC"
+ },
  "1767080": {
   "shares": 2240,
   "value": 2385843,
@@ -7323,6 +7503,11 @@
   "shares": 763,
   "value": 812679,
   "name": "VeraBank, N.A."
+ },
+ "1767306": {
+  "shares": 174092,
+  "value": 185427130,
+  "name": "Vanguard Personalized Indexing Management, LLC"
  },
  "1767307": {
   "shares": 2904,
@@ -7614,11 +7799,6 @@
   "value": 237519,
   "name": "MONOGRAPH WEALTH ADVISORS, LLC"
  },
- "1776792": {
-  "shares": 1451,
-  "value": 1545475,
-  "name": "Realta Investment Advisors"
- },
  "1776878": {
   "shares": 1576,
   "value": 1678613,
@@ -7638,11 +7818,6 @@
   "shares": 303569,
   "value": 323334378,
   "name": "Atreides Management, LP"
- },
- "1778131": {
-  "shares": 273772,
-  "value": 291597295,
-  "name": "BI Asset Management Fondsmaeglerselskab A/S"
  },
  "1779040": {
   "shares": 1301,
@@ -7688,11 +7863,6 @@
   "shares": 33623,
   "value": 35812194,
   "name": "Osmosis Investment Management UK Ltd"
- },
- "1780985": {
-  "shares": 3434,
-  "value": 3658517,
-  "name": "OneAscent Financial Services LLC"
  },
  "1781284": {
   "shares": 5869,
@@ -7814,20 +7984,10 @@
   "value": 2243122,
   "name": "Cinctive Capital Management LP"
  },
- "1787274": {
-  "shares": 281,
-  "value": 299296,
-  "name": "Sierra Capital LLC"
- },
  "1787596": {
   "shares": 3309,
   "value": 3524449,
   "name": "Aperture Investors, LLC"
- },
- "1787663": {
-  "shares": 2657,
-  "value": 2829997,
-  "name": "RIVERSEDGE ADVISORS, LLC"
  },
  "1788587": {
   "shares": 15868,
@@ -7869,6 +8029,11 @@
   "value": 842622,
   "name": "Triton Wealth Management, PLLC"
  },
+ "1791965": {
+  "shares": 11894,
+  "value": 12668330,
+  "name": "Kingsview Wealth Management, LLC"
+ },
  "1791996": {
   "shares": 2598,
   "value": 2766630,
@@ -7878,11 +8043,6 @@
   "shares": 1552,
   "value": 1703074,
   "name": "Net Worth Advisory Group"
- },
- "1792167": {
-  "shares": 28189,
-  "value": 30024232,
-  "name": "Meeder Advisory Services, Inc."
  },
  "1792283": {
   "shares": 5034,
@@ -7909,6 +8069,11 @@
   "value": 2733121,
   "name": "Relyea Zuckerberg Hanson LLC"
  },
+ "1793755": {
+  "shares": 30200,
+  "value": 32165,
+  "name": "Banque Cantonale Vaudoise"
+ },
  "1793904": {
   "shares": 2058,
   "value": 2191923,
@@ -7923,11 +8088,6 @@
   "shares": 318,
   "value": 338705,
   "name": "SCHWARZ DYGOS WHEELER INVESTMENT ADVISORS LLC"
- },
- "1794543": {
-  "shares": 5019,
-  "value": 5345672,
-  "name": "Kathmere Capital Management, LLC"
  },
  "1794820": {
   "shares": 225,
@@ -8174,11 +8334,6 @@
   "value": 7945002,
   "name": "Perennial Investment Advisors, LLC"
  },
- "1801619": {
-  "shares": 73,
-  "value": 77949,
-  "name": "BELLEVUE ASSET MANAGEMENT, LLC"
- },
  "1801667": {
   "shares": 10155,
   "value": 10816670,
@@ -8213,11 +8368,6 @@
   "shares": 542,
   "value": 577,
   "name": "Aurora Private Wealth, Inc."
- },
- "1802136": {
-  "shares": 344,
-  "value": 415926,
-  "name": "Investment Research & Advisory Group, Inc."
  },
  "1802167": {
   "shares": 14270,
@@ -8278,11 +8428,6 @@
   "shares": 2759,
   "value": 2938638,
   "name": "HOHIMER WEALTH MANAGEMENT, LLC"
- },
- "1802539": {
-  "shares": 66707,
-  "value": 71042955,
-  "name": "M&G Plc"
  },
  "1802654": {
   "shares": 1735,
@@ -8349,6 +8494,11 @@
   "value": 985227,
   "name": "Mine & Arao Wealth Creation & Management, LLC."
  },
+ "1803058": {
+  "shares": 2168,
+  "value": 2309313,
+  "name": "EPG Wealth Management LLC"
+ },
  "1803084": {
   "shares": 2364,
   "value": 2517934,
@@ -8404,10 +8554,10 @@
   "value": 716819,
   "name": "BALLAST ADVISORS LLC"
  },
- "1803519": {
-  "shares": 10222,
-  "value": 10887228,
-  "name": "Aprio Wealth Management, LLC"
+ "1803456": {
+  "shares": 1621,
+  "value": 1726465,
+  "name": "N.E.W. Advisory Services LLC"
  },
  "1803523": {
   "shares": 872,
@@ -8519,6 +8669,16 @@
   "value": 4409081,
   "name": "SHP Wealth Management"
  },
+ "1807270": {
+  "shares": 21,
+  "value": 22367,
+  "name": "Luminist Capital LLC"
+ },
+ "1807283": {
+  "shares": 184,
+  "value": 195980,
+  "name": "High Note Wealth, LLC"
+ },
  "1807902": {
   "shares": 104737,
   "value": 111556426,
@@ -8604,6 +8764,11 @@
   "value": 3756644,
   "name": "Rothschild Wealth LLC"
  },
+ "1811491": {
+  "shares": 1010,
+  "value": 1075554,
+  "name": "Auxano Advisors, LLC"
+ },
  "1811568": {
   "shares": 105647,
   "value": 112525676,
@@ -8619,20 +8784,25 @@
   "value": 779663,
   "name": "Richard P Slaughter Associates Inc"
  },
+ "1811805": {
+  "shares": 442,
+  "value": 470779,
+  "name": "Triton Financial Group Inc"
+ },
  "1811806": {
   "shares": 123,
   "value": 131016,
   "name": "Davis Capital Management"
  },
+ "1812090": {
+  "shares": 67468,
+  "value": 71861168,
+  "name": "Vise Technologies, Inc."
+ },
  "1812103": {
   "shares": 1257,
   "value": 1338843,
   "name": "Rosenberg Matthew Hamilton"
- },
- "1812155": {
-  "shares": 205,
-  "value": 218348,
-  "name": "StrongBox Wealth, LLC"
  },
  "1812178": {
   "shares": 78705,
@@ -8739,6 +8909,11 @@
   "value": 2171759,
   "name": "Independent Solutions Wealth Management, LLC"
  },
+ "1818604": {
+  "shares": 18800,
+  "value": 20630566,
+  "name": "INTERNATIONAL ASSETS INVESTMENT MANAGEMENT, LLC"
+ },
  "1818759": {
   "shares": 1693,
   "value": 1803231,
@@ -8788,6 +8963,11 @@
   "shares": 200,
   "value": 213022,
   "name": "LOUNTZIS ASSET MANAGEMENT, LLC"
+ },
+ "1821336": {
+  "shares": 700,
+  "value": 745577,
+  "name": "Mechanics Financial Corp"
  },
  "1821406": {
   "shares": 316,
@@ -8874,6 +9054,11 @@
   "value": 66047,
   "name": "IAG Wealth Partners, LLC"
  },
+ "1827844": {
+  "shares": 252,
+  "value": 268408,
+  "name": "TFC Financial Management, Inc."
+ },
  "1828301": {
   "shares": 20697,
   "value": 22044582,
@@ -8939,6 +9124,11 @@
   "value": 1332453,
   "name": "Planned Solutions, Inc."
  },
+ "1831416": {
+  "shares": 10,
+  "value": 10651,
+  "name": "MTM Investment Management, LLC"
+ },
  "1831542": {
   "shares": 1492,
   "value": 1589252,
@@ -8954,15 +9144,15 @@
   "value": 977770,
   "name": "Beacon Bank & Trust"
  },
+ "1832097": {
+  "shares": 8027,
+  "value": 8549696,
+  "name": "WOLFF WIESE MAGANA LLC"
+ },
  "1832158": {
   "shares": 17714,
   "value": 18867359,
   "name": "SEAVIEW INVESTMENT MANAGERS LLC"
- },
- "1832190": {
-  "shares": 1973,
-  "value": 2101469,
-  "name": "Founders Financial Alliance, LLC"
  },
  "1832521": {
   "shares": 210,
@@ -9014,6 +9204,11 @@
   "value": 788200,
   "name": "David J Yvars Group"
  },
+ "1837309": {
+  "shares": 1175671,
+  "value": 1252218939,
+  "name": "Polar Capital Holdings Plc"
+ },
  "1838222": {
   "shares": 20231,
   "value": 21548,
@@ -9028,6 +9223,11 @@
   "shares": 3731,
   "value": 3973658,
   "name": "AlTi Global, Inc.  (ALTI)"
+ },
+ "1839307": {
+  "shares": 97,
+  "value": 103316,
+  "name": "GoalVest Advisory LLC"
  },
  "1839421": {
   "shares": 2149,
@@ -9259,11 +9459,6 @@
   "value": 541076,
   "name": "Veery Capital, LLC"
  },
- "1844424": {
-  "shares": 2454,
-  "value": 2613714,
-  "name": "Madison Wealth Partners, Inc"
- },
  "1844568": {
   "shares": 650,
   "value": 692603,
@@ -9384,6 +9579,11 @@
   "value": 4920809,
   "name": "MBL Wealth, LLC"
  },
+ "1845793": {
+  "shares": 2044,
+  "value": 2176635,
+  "name": "PGIM Custom Harvest LLC"
+ },
  "1845838": {
   "shares": 1007,
   "value": 1095616,
@@ -9459,6 +9659,11 @@
   "value": 2194324,
   "name": "Red Wave Investments LLC"
  },
+ "1846532": {
+  "shares": 29240,
+  "value": 31144115,
+  "name": "Continuum Advisory, LLC"
+ },
  "1846711": {
   "shares": 3298,
   "value": 3911518,
@@ -9474,6 +9679,11 @@
   "value": 2701119,
   "name": "Round Rock Advisors LLC"
  },
+ "1847328": {
+  "shares": 340887,
+  "value": 363082153,
+  "name": "Nykredit A/S"
+ },
  "1847343": {
   "shares": 1463,
   "value": 1557941,
@@ -9488,11 +9698,6 @@
   "shares": 231645,
   "value": 246726379,
   "name": "B. Metzler seel. Sohn & Co. AG"
- },
- "1848433": {
-  "shares": 5554,
-  "value": 5915454,
-  "name": "Coppell Advisory Solutions LLC"
  },
  "1849055": {
   "shares": 2467,
@@ -9569,6 +9774,11 @@
   "value": 469750,
   "name": "South Shore Capital Advisors"
  },
+ "1853322": {
+  "shares": 22738,
+  "value": 24218471,
+  "name": "DARK FOREST CAPITAL MANAGEMENT LP"
+ },
  "1853401": {
   "shares": 365,
   "value": 388765,
@@ -9584,6 +9794,11 @@
   "value": 8435221,
   "name": "Naviter Wealth, LLC"
  },
+ "1855713": {
+  "shares": 31734,
+  "value": 33800388,
+  "name": "WCG Wealth Advisors LLC"
+ },
  "1855967": {
   "shares": 292,
   "value": 311012,
@@ -9593,6 +9808,11 @@
   "shares": 8500,
   "value": 9053096,
   "name": "Blue Trust, Inc."
+ },
+ "1856103": {
+  "shares": 2320,
+  "value": 2471000,
+  "name": "PINNBROOK CAPITAL MANAGEMENT LP"
  },
  "1856405": {
   "shares": 8784,
@@ -9688,6 +9908,11 @@
   "shares": 1705,
   "value": 1815981,
   "name": "SageGuard Financial Group, LLC"
+ },
+ "1861642": {
+  "shares": 23958,
+  "value": 25517905,
+  "name": "Hennion & Walsh Asset Management, Inc."
  },
  "1861752": {
   "shares": 571,
@@ -9884,6 +10109,11 @@
   "value": 1804296,
   "name": "Five Oceans Advisors"
  },
+ "1877090": {
+  "shares": 335,
+  "value": 296441,
+  "name": "Twelve Points Wealth Management LLC"
+ },
  "1877093": {
   "shares": 1213,
   "value": 1291978,
@@ -10019,10 +10249,10 @@
   "value": 10652,
   "name": "MARYLAND CAPITAL ADVISORS INC."
  },
- "1891240": {
-  "shares": 1218,
-  "value": 1296939,
-  "name": "Independent Wealth Network Inc."
+ "1891713": {
+  "shares": 1502,
+  "value": 1599798,
+  "name": "Herold Advisors, Inc."
  },
  "1891904": {
   "shares": 11480,
@@ -10044,6 +10274,11 @@
   "value": 15977,
   "name": "Atlantic Private Wealth, LLC"
  },
+ "1893159": {
+  "shares": 24688,
+  "value": 25572407,
+  "name": "NorthCrest Asset Manangement, LLC"
+ },
  "1893261": {
   "shares": 745,
   "value": 793507,
@@ -10058,6 +10293,11 @@
   "shares": 2142,
   "value": 2281466,
   "name": "Burns Matteson Capital Management, LLC"
+ },
+ "1894302": {
+  "shares": 1714,
+  "value": 1825732,
+  "name": "SJS Investment Consulting Inc."
  },
  "1894447": {
   "shares": 2724,
@@ -10144,6 +10384,11 @@
   "value": 2366221,
   "name": "BayBridge Capital Group, LLC"
  },
+ "1899030": {
+  "shares": 25254,
+  "value": 26897771,
+  "name": "Fifth Third Wealth Advisors LLC"
+ },
  "1899146": {
   "shares": 340,
   "value": 362137,
@@ -10158,6 +10403,11 @@
   "shares": 448,
   "value": 477617,
   "name": "Washington Trust Advisors, Inc."
+ },
+ "1900110": {
+  "shares": 7072,
+  "value": 7532206,
+  "name": "DGS Capital Management, LLC"
  },
  "1900406": {
   "shares": 567,
@@ -10193,6 +10443,11 @@
   "shares": 4919,
   "value": 5239276,
   "name": "CHANNING GLOBAL ADVISORS, LLC"
+ },
+ "1901275": {
+  "shares": 13174,
+  "value": 14031917,
+  "name": "Ameritas Advisory Services, LLC"
  },
  "1901403": {
   "shares": 4893,
@@ -10258,6 +10513,11 @@
   "shares": 2429,
   "value": 2587345,
   "name": "SHELTON WEALTH MANAGEMENT, LLC"
+ },
+ "1904274": {
+  "shares": 20367,
+  "value": 21096546,
+  "name": "Wedmont Private Capital"
  },
  "1904388": {
   "shares": 1776,
@@ -10328,6 +10588,11 @@
   "shares": 1190,
   "value": 1268981,
   "name": "FSA Advisors, Inc."
+ },
+ "1905663": {
+  "shares": 3351,
+  "value": 3569149,
+  "name": "EARNED WEALTH ADVISORS, LLC"
  },
  "1905669": {
   "shares": 1125,
@@ -10494,11 +10759,6 @@
   "value": 345630325,
   "name": "Czech National Bank"
  },
- "1908938": {
-  "shares": 219,
-  "value": 232954,
-  "name": "Beaird Harris Wealth Management, LLC"
- },
  "1908944": {
   "shares": 1742,
   "value": 1855559,
@@ -10528,6 +10788,11 @@
   "shares": 4903,
   "value": 5222237,
   "name": "PRIMORIS WEALTH ADVISORS, LLC"
+ },
+ "1909664": {
+  "shares": 208,
+  "value": 221543,
+  "name": "Pitti Group Wealth Management, LLC"
  },
  "1909760": {
   "shares": 2685,
@@ -10604,11 +10869,6 @@
   "value": 500643,
   "name": "Kellett Wealth Advisors, LLC"
  },
- "1910383": {
-  "shares": 390,
-  "value": 415393,
-  "name": "Joseph Group Capital Management"
- },
  "1910386": {
   "shares": 462,
   "value": 418064,
@@ -10618,11 +10878,6 @@
   "shares": 379,
   "value": 201293,
   "name": "DRAVO BAY LLC"
- },
- "1910398": {
-  "shares": 8694,
-  "value": 9260400,
-  "name": "Prosperity Consulting Group, LLC"
  },
  "1910411": {
   "shares": 3772,
@@ -10643,6 +10898,11 @@
   "shares": 1811,
   "value": 1928832,
   "name": "Bryant Woods Investment Advisors, LLC"
+ },
+ "1910666": {
+  "shares": 12774,
+  "value": 13605715,
+  "name": "City State Bank"
  },
  "1910852": {
   "shares": 446,
@@ -10718,6 +10978,11 @@
   "shares": 2384,
   "value": 2539338,
   "name": "ADAMSBROWN WEALTH CONSULTANTS LLC"
+ },
+ "1911253": {
+  "shares": 51905,
+  "value": 55284858,
+  "name": "HB Wealth Management, LLC"
  },
  "1911264": {
   "shares": 277,
@@ -10818,6 +11083,11 @@
   "shares": 200,
   "value": 213022,
   "name": "Global Wealth Strategies & Associates"
+ },
+ "1912338": {
+  "shares": 5348,
+  "value": 5695970,
+  "name": "Quent Capital, LLC"
  },
  "1912339": {
   "shares": 2543,
@@ -10924,10 +11194,20 @@
   "value": 159354697,
   "name": "ASR Vermogensbeheer N.V."
  },
+ "1916908": {
+  "shares": 1758,
+  "value": 1872463,
+  "name": "AXQ CAPITAL, LP"
+ },
  "1917686": {
   "shares": 1029,
   "value": 1096168,
   "name": "Mason & Associates Inc"
+ },
+ "1917704": {
+  "shares": 487,
+  "value": 518775,
+  "name": "Integrity Financial Corp /WA"
  },
  "1918181": {
   "shares": 524202,
@@ -10969,11 +11249,6 @@
   "value": 424979,
   "name": "Hutchens & Kramer Investment Management Group, LLC"
  },
- "1921196": {
-  "shares": 414,
-  "value": 440570,
-  "name": "Strengthening Families & Communities, LLC"
- },
  "1921304": {
   "shares": 457,
   "value": 487583,
@@ -10989,11 +11264,6 @@
   "value": 1504285,
   "name": "Beacon Capital Management, LLC"
  },
- "1922200": {
-  "shares": 2676,
-  "value": 2851268,
-  "name": "Greenspring Advisors, LLC"
- },
  "1922281": {
   "shares": 914,
   "value": 973511,
@@ -11008,6 +11278,11 @@
   "shares": 356,
   "value": 379179,
   "name": "MAYPORT, LLC"
+ },
+ "1923052": {
+  "shares": 2848,
+  "value": 3033502,
+  "name": "CAPSTONE WEALTH MANAGEMENT GROUP, LLC"
  },
  "1923053": {
   "shares": 3116,
@@ -11184,6 +11459,11 @@
   "value": 436696,
   "name": "Wallace Advisory Group, LLC"
  },
+ "1932952": {
+  "shares": 1660,
+  "value": 1767646,
+  "name": "ARMSTRONG ADVISORY GROUP, INC"
+ },
  "1933059": {
   "shares": 773,
   "value": 823337,
@@ -11274,6 +11554,11 @@
   "value": 82157260,
   "name": "One Way Holdings LLC"
  },
+ "1940917": {
+  "shares": 154,
+  "value": 164383,
+  "name": "Signature Resources Capital Management, LLC"
+ },
  "1941030": {
   "shares": 8245,
   "value": 8781744,
@@ -11338,6 +11623,11 @@
   "shares": 419918,
   "value": 447259101,
   "name": "Corient Private Wealth LP"
+ },
+ "1948904": {
+  "shares": 1065,
+  "value": 141390,
+  "name": "Dunhill Financial, LLC"
  },
  "1949059": {
   "shares": 608,
@@ -11524,11 +11814,6 @@
   "value": 1361690,
   "name": "Strategic Investment Solutions, Inc. /IL"
  },
- "1960212": {
-  "shares": 25,
-  "value": 26628,
-  "name": "JDM Financial Group LLC"
- },
  "1960749": {
   "shares": 317,
   "value": 337671,
@@ -11563,6 +11848,11 @@
   "shares": 375,
   "value": 403531,
   "name": "TCP Asset Management, LLC"
+ },
+ "1962236": {
+  "shares": 1595,
+  "value": 1698964,
+  "name": "Kingdom Financial Group LLC."
  },
  "1962449": {
   "shares": 11728,
@@ -11694,6 +11984,11 @@
   "value": 1735064,
   "name": "DEEPWATER ASSET MANAGEMENT, LLC"
  },
+ "1964203": {
+  "shares": 2196,
+  "value": 2338704,
+  "name": "Richard W. Paul & Associates, LLC"
+ },
  "1964298": {
   "shares": 692,
   "value": 737425,
@@ -11788,6 +12083,11 @@
   "shares": 1433,
   "value": 1526303,
   "name": "TFB Advisors LLC"
+ },
+ "1965207": {
+  "shares": 781,
+  "value": 831851,
+  "name": "Quarry LP"
  },
  "1965241": {
   "shares": 10789,
@@ -11959,11 +12259,6 @@
   "value": 9836675,
   "name": "Midwest Financial Group LLC"
  },
- "1967227": {
-  "shares": 1,
-  "value": 1066,
-  "name": "Financial Alternatives, Inc"
- },
  "1967332": {
   "shares": 250,
   "value": 266278,
@@ -12093,11 +12388,6 @@
   "shares": 721,
   "value": 767944,
   "name": "CHANNEL WEALTH LLC"
- },
- "1975700": {
-  "shares": 14245,
-  "value": 15172077,
-  "name": "Decker Retirement Planning Inc."
  },
  "1976010": {
   "shares": 588,
@@ -12234,6 +12524,11 @@
   "value": 502732,
   "name": "First County Bank /CT/"
  },
+ "1984256": {
+  "shares": 253,
+  "value": 269473,
+  "name": "Vanguard National Trust Co"
+ },
  "1984475": {
   "shares": 31119,
   "value": 33274097,
@@ -12364,11 +12659,6 @@
   "value": 749969,
   "name": "LongView Wealth Management"
  },
- "1990699": {
-  "shares": 15471,
-  "value": 16478684,
-  "name": "NORDEN GROUP LLC"
- },
  "1990849": {
   "shares": 1074,
   "value": 1143928,
@@ -12383,6 +12673,11 @@
   "shares": 10,
   "value": 10651,
   "name": "Strategic Advocates LLC"
+ },
+ "1991463": {
+  "shares": 7332,
+  "value": 7809948,
+  "name": "Prosperity Wealth Management, Inc."
  },
  "1991835": {
   "shares": 33935,
@@ -12444,6 +12739,11 @@
   "value": 1271741,
   "name": "Borer Denton & Associates, Inc."
  },
+ "1993888": {
+  "shares": 1017276,
+  "value": 1083510763,
+  "name": "Pictet Asset Management Holding SA"
+ },
  "1994332": {
   "shares": 1115,
   "value": 1068348,
@@ -12458,11 +12758,6 @@
   "shares": 6369,
   "value": 6783872,
   "name": "Independence Square Holdings, LLC"
- },
- "1994744": {
-  "shares": 1500,
-  "value": 1597665,
-  "name": "Centennial Bank/AR/"
  },
  "1994827": {
   "shares": 476,
@@ -12513,6 +12808,11 @@
   "shares": 1540,
   "value": 1640153,
   "name": "Financial Security Advisor, Inc."
+ },
+ "1997685": {
+  "shares": 477,
+  "value": 508057,
+  "name": "Arlington Trust Co LLC"
  },
  "1998000": {
   "shares": 2860,
@@ -12573,11 +12873,6 @@
   "shares": 6859,
   "value": 7305073,
   "name": "Premier Path Wealth Partners, LLC"
- },
- "2000314": {
-  "shares": 1151,
-  "value": 1225942,
-  "name": "United Community Bank"
  },
  "2000355": {
   "shares": 254,
@@ -12759,11 +13054,6 @@
   "value": 702973,
   "name": "Bruce G. Allen Investments, LLC"
  },
- "2005547": {
-  "shares": 87,
-  "value": 92665,
-  "name": "Cetera Trust Company, N.A"
- },
  "2006218": {
   "shares": 1393,
   "value": 1260959,
@@ -12798,11 +13088,6 @@
   "shares": 329,
   "value": 350767,
   "name": "Valued Wealth Advisors LLC"
- },
- "200724": {
-  "shares": 1458,
-  "value": 1553443,
-  "name": "SMITH, MOORE & CO."
  },
  "2007591": {
   "shares": 25549,
@@ -12889,6 +13174,11 @@
   "value": 597525,
   "name": "Alternative Investment Advisors, LLC."
  },
+ "2009539": {
+  "shares": 47908,
+  "value": 51027290,
+  "name": "Rakuten Securities, Inc."
+ },
  "2009591": {
   "shares": 437,
   "value": 465453,
@@ -12929,10 +13219,20 @@
   "value": 3038759,
   "name": "Gilliland Jeter Wealth Management LLC"
  },
+ "2010029": {
+  "shares": 545,
+  "value": 580406,
+  "name": "EVOLUTION WEALTH MANAGEMENT INC."
+ },
  "2010145": {
   "shares": 357,
   "value": 380244,
   "name": "KITCHING PARTNERS, LLC"
+ },
+ "2010185": {
+  "shares": 257,
+  "value": 273733,
+  "name": "Thayer Partners, LLC / MA"
  },
  "2010186": {
   "shares": 9127,
@@ -12953,6 +13253,11 @@
   "shares": 8641,
   "value": 9203653,
   "name": "Portfolio Design Labs, LLC"
+ },
+ "2010374": {
+  "shares": 545,
+  "value": 580485,
+  "name": "PFC CAPITAL GROUP, INC."
  },
  "2010393": {
   "shares": 27016,
@@ -13019,11 +13324,6 @@
   "value": 465457,
   "name": "Maia Wealth LLC"
  },
- "2010926": {
-  "shares": 15811,
-  "value": 16839926,
-  "name": "Signal Advisors Wealth, LLC"
- },
  "2010942": {
   "shares": 5352,
   "value": 5700295,
@@ -13053,6 +13353,11 @@
   "shares": 152522,
   "value": 162452707,
   "name": "Nationale-Nederlanden Powszechne Towarzystwo Emerytalne S.A."
+ },
+ "2011145": {
+  "shares": 11,
+  "value": 11717,
+  "name": "Atlantic Edge Private Wealth Management, LLC"
  },
  "2011147": {
   "shares": 1342,
@@ -13209,6 +13514,11 @@
   "value": 3487900,
   "name": "Advyzon Investment Management, LLC"
  },
+ "2011882": {
+  "shares": 86,
+  "value": 91599,
+  "name": "FOSTER DYKEMA CABOT & PARTNERS, LLC"
+ },
  "2011891": {
   "shares": 18520,
   "value": 19726370,
@@ -13243,6 +13553,11 @@
   "shares": 669,
   "value": 712167,
   "name": "Lakeridge Wealth Management LLC"
+ },
+ "2012031": {
+  "shares": 129,
+  "value": 137399,
+  "name": "Financial Network Wealth Advisors LLC"
  },
  "2012032": {
   "shares": 15371,
@@ -13494,6 +13809,11 @@
   "value": 950423,
   "name": "KIRTLAND HILLS CAPITAL MANAGEMENT, LLC"
  },
+ "2019316": {
+  "shares": 1791,
+  "value": 1907621,
+  "name": "Heritage Family Offices, LLP"
+ },
  "2019337": {
   "shares": 3044,
   "value": 3242323,
@@ -13504,10 +13824,10 @@
   "value": 1302658,
   "name": "Capstone Wealth Management, LLC"
  },
- "2019946": {
-  "shares": 161,
-  "value": 171483,
-  "name": "Mowery & Schoenfeld Wealth Management, LLC"
+ "2019663": {
+  "shares": 16037,
+  "value": 17081663,
+  "name": "Ashton Thomas Private Wealth, LLC"
  },
  "2020066": {
   "shares": 4973,
@@ -13589,6 +13909,11 @@
   "value": 677006,
   "name": "49 WEALTH MANAGEMENT, LLC"
  },
+ "2022297": {
+  "shares": 193573,
+  "value": 206189578,
+  "name": "Federation des caisses Desjardins du Quebec"
+ },
  "2022427": {
   "shares": 87,
   "value": 92674,
@@ -13629,6 +13954,11 @@
   "value": 805223,
   "name": "Perissos Private Wealth Management, LLC"
  },
+ "2023097": {
+  "shares": 1325,
+  "value": 1411271,
+  "name": "New Covenant Trust Company, N.A."
+ },
  "2023168": {
   "shares": 6614,
   "value": 7044664,
@@ -13648,6 +13978,11 @@
   "shares": 5108,
   "value": 5441071,
   "name": "Kelly Financial Services LLC"
+ },
+ "2023375": {
+  "shares": 1452,
+  "value": 1546632,
+  "name": "Gen-Wealth Partners Inc"
  },
  "2023380": {
   "shares": 1730,
@@ -13754,11 +14089,6 @@
   "value": 63906600,
   "name": "KCM Capital Inc"
  },
- "2027450": {
-  "shares": 50292,
-  "value": 53566512,
-  "name": "Global X Japan Co., Ltd."
- },
  "2028202": {
   "shares": 1052,
   "value": 1120496,
@@ -13814,15 +14144,15 @@
   "value": 29392015,
   "name": "DIVERSIFY WEALTH MANAGEMENT, LLC"
  },
- "2030974": {
-  "shares": 530,
-  "value": 564508,
-  "name": "Kings Path Partners LLC"
- },
  "2031123": {
   "shares": 421,
   "value": 448528,
   "name": "Cannon Financial Strategists, Inc."
+ },
+ "2031291": {
+  "shares": 320,
+  "value": 340835,
+  "name": "Squire Investment Management Company, LLC"
  },
  "2031637": {
   "shares": 242,
@@ -13853,11 +14183,6 @@
   "shares": 869,
   "value": 925656,
   "name": "Richmond Investment Services, LLC"
- },
- "2032103": {
-  "shares": 191,
-  "value": 203436,
-  "name": "IMG Wealth Management, Inc."
  },
  "2032331": {
   "shares": 3029,
@@ -13894,11 +14219,6 @@
   "value": 284384,
   "name": "Fairfield Financial Advisors, LTD"
  },
- "2033266": {
-  "shares": 2938,
-  "value": 3129293,
-  "name": "OPTIMIZE FINANCIAL INC."
- },
  "2033299": {
   "shares": 298,
   "value": 317403,
@@ -13913,11 +14233,6 @@
   "shares": 2084,
   "value": 2219689,
   "name": "Ted Buchan & Co"
- },
- "2033536": {
-  "shares": 493,
-  "value": 525242,
-  "name": "Northwest & Ethical Investments L.P."
  },
  "2033735": {
   "shares": 1310,
@@ -13969,6 +14284,11 @@
   "value": 362248,
   "name": "Tumwater Wealth Management, LLC"
  },
+ "2034793": {
+  "shares": 1194,
+  "value": 1271934,
+  "name": "Ariadne Wealth Management, LP"
+ },
  "2035144": {
   "shares": 226,
   "value": 240715,
@@ -13988,6 +14308,11 @@
   "shares": 358,
   "value": 381309,
   "name": "VISTA INVESTMENT PARTNERS II, LLC"
+ },
+ "2035324": {
+  "shares": 3659,
+  "value": 3487722,
+  "name": "NEW WAVE WEALTH ADVISORS LLC"
  },
  "2035325": {
   "shares": 111339,
@@ -14158,6 +14483,11 @@
   "shares": 419,
   "value": 446281,
   "name": "Dale Q Rice Investment Management Ltd"
+ },
+ "2041436": {
+  "shares": 92,
+  "value": 97990,
+  "name": "Principia Wealth Advisory, LLC"
  },
  "2041807": {
   "shares": 202,
@@ -14799,11 +15129,6 @@
   "value": 6391,
   "name": "Kentucky Trust Co"
  },
- "2054108": {
-  "shares": 5055,
-  "value": 5384530,
-  "name": "Permanent Capital Management, LP"
- },
  "2054111": {
   "shares": 1396,
   "value": 1444734,
@@ -14894,6 +15219,11 @@
   "value": 2688585,
   "name": "Impact Capital Partners LLC"
  },
+ "2054966": {
+  "shares": 1249,
+  "value": 1329797,
+  "name": "Rialto Wealth Management, LLC"
+ },
  "2054980": {
   "shares": 3203,
   "value": 3411135,
@@ -14948,6 +15278,11 @@
   "shares": 14942,
   "value": 15914591,
   "name": "Cornerstone Select Advisors, LLC"
+ },
+ "2055492": {
+  "shares": 15304,
+  "value": 16300460,
+  "name": "AssuredPartners Investment Advisors, LLC"
  },
  "2055521": {
   "shares": 1733,
@@ -15009,6 +15344,11 @@
   "value": 1544410,
   "name": "Vista Cima Wealth Management LLC"
  },
+ "2055916": {
+  "shares": 709,
+  "value": 755078,
+  "name": "Superior Planning, LLC"
+ },
  "2055997": {
   "shares": 258,
   "value": 297805,
@@ -15064,6 +15404,11 @@
   "value": 6692965,
   "name": "MSH Capital Advisors LLC"
  },
+ "2056313": {
+  "shares": 2092,
+  "value": 2228211,
+  "name": "Bernard Wealth Management Corp."
+ },
  "2056334": {
   "shares": 4132,
   "value": 4401035,
@@ -15083,6 +15428,11 @@
   "shares": 25031,
   "value": 26660814,
   "name": "Everest Financial Group LLC"
+ },
+ "2056414": {
+  "shares": 6487,
+  "value": 6909380,
+  "name": "Uniting Wealth Partners, LLC"
  },
  "2056418": {
   "shares": 4740,
@@ -15219,6 +15569,11 @@
   "value": 300362,
   "name": "VEGA INVESTMENT SOLUTIONS"
  },
+ "2056922": {
+  "shares": 510,
+  "value": 543206,
+  "name": "Dogwood Wealth Management LLC"
+ },
  "2057004": {
   "shares": 639,
   "value": 680836,
@@ -15234,25 +15589,20 @@
   "value": 5717350,
   "name": "SCHNIEDERS CAPITAL MANAGEMENT, LLC."
  },
- "2057060": {
-  "shares": 325584,
-  "value": 346782773,
-  "name": "GF FUND MANAGEMENT CO. LTD."
- },
  "2057078": {
   "shares": 8000,
   "value": 8520880,
   "name": "Warm Springs Advisors Inc."
  },
+ "2057170": {
+  "shares": 1037419,
+  "value": 1098476489,
+  "name": "Universal- Beteiligungs- und Servicegesellschaft mbH"
+ },
  "2057199": {
   "shares": 1695,
   "value": 1805361,
   "name": "Chokshi & Queen Wealth Advisors, Inc"
- },
- "2057200": {
-  "shares": 3100,
-  "value": 3301717,
-  "name": "Griffith & Werner, Inc."
  },
  "2057208": {
   "shares": 701,
@@ -15324,15 +15674,15 @@
   "value": 3319080,
   "name": "WEALTHEDGE INVESTMENT ADVISORS, LLC"
  },
- "2058771": {
-  "shares": 14,
-  "value": 14949,
-  "name": "Copia Wealth Management"
- },
  "2058816": {
   "shares": 228,
   "value": 243161,
   "name": "BANNERMAN WEALTH MANAGEMENT GROUP, LLC"
+ },
+ "2058915": {
+  "shares": 511,
+  "value": 544272,
+  "name": "Kilter Group LLC"
  },
  "2059107": {
   "shares": 319,
@@ -15464,6 +15814,11 @@
   "value": 21849892,
   "name": "BYRNE FINANCIAL FREEDOM, LLC"
  },
+ "2064039": {
+  "shares": 34526,
+  "value": 36773988,
+  "name": "North Dakota State Investment Board"
+ },
  "2064329": {
   "shares": 556,
   "value": 592200,
@@ -15483,6 +15838,11 @@
   "shares": 1419,
   "value": 1511391,
   "name": "Pacific Capital Partners Ltd"
+ },
+ "2065247": {
+  "shares": 177,
+  "value": 188565,
+  "name": "Balance Wealth Partners LLC"
  },
  "2065331": {
   "shares": 20000,
@@ -15644,11 +16004,6 @@
   "value": 4672708,
   "name": "Phillips & Co Advisors, LLC"
  },
- "2069023": {
-  "shares": 5573,
-  "value": 5935566,
-  "name": "Vision Retirement, LLC"
- },
  "2069031": {
   "shares": 10538,
   "value": 11224000,
@@ -15694,11 +16049,6 @@
   "value": 429239,
   "name": "Kondo Wealth Advisors, Inc."
  },
- "2071170": {
-  "shares": 32844,
-  "value": 34982473,
-  "name": "TOWARZYSTWO FUNDUSZY INWESTYCYJNYCH PZU SA"
- },
  "2071183": {
   "shares": 1432,
   "value": 1525238,
@@ -15724,11 +16074,6 @@
   "value": 216419701,
   "name": "Life Cycle Investment Partners Ltd"
  },
- "2072569": {
-  "shares": 1148,
-  "value": 1222768,
-  "name": "HORAN Wealth, LLC"
- },
  "2073596": {
   "shares": 435,
   "value": 463323,
@@ -15753,11 +16098,6 @@
   "shares": 9,
   "value": 9069,
   "name": "Investors Portfolio Services LLC"
- },
- "2074052": {
-  "shares": 22,
-  "value": 23512,
-  "name": "MASECO LLP"
  },
  "2074418": {
   "shares": 2525,
@@ -15989,6 +16329,11 @@
   "value": 1908677,
   "name": "Vilga Financial Planning LLC"
  },
+ "2083499": {
+  "shares": 415,
+  "value": 442021,
+  "name": "Bannerstone Capital Management, LLC"
+ },
  "2083500": {
   "shares": 5,
   "value": 4057,
@@ -16073,11 +16418,6 @@
   "shares": 2711,
   "value": 2887518,
   "name": "Pitcairn Wealth Advisors LLC"
- },
- "2089183": {
-  "shares": 14,
-  "value": 14912,
-  "name": "Align Financial, LLC"
  },
  "2089528": {
   "shares": 1377,
@@ -16209,6 +16549,11 @@
   "value": 128354276,
   "name": "Danica Pension, Livsforsikringsaktieselskab"
  },
+ "2096203": {
+  "shares": 246,
+  "value": 261548,
+  "name": "Torren Management, LLC"
+ },
  "2096298": {
   "shares": 1527,
   "value": 1626484,
@@ -16268,6 +16613,11 @@
   "shares": 1076,
   "value": 1146058,
   "name": "Connecticut Capital Management Group, LLC"
+ },
+ "2097943": {
+  "shares": 163,
+  "value": 173613,
+  "name": "Godfrey Financial Associates, Inc."
  },
  "2098400": {
   "shares": 4677,
@@ -16353,11 +16703,6 @@
   "shares": 5963,
   "value": 6350788,
   "name": "JM2 Capital Inc."
- },
- "2103435": {
-  "shares": 5662,
-  "value": 6077,
-  "name": "Polaris Financial Partners"
  },
  "2103443": {
   "shares": 2913,
@@ -16549,6 +16894,11 @@
   "value": 271755,
   "name": "J. Team Financial, Inc."
  },
+ "2107657": {
+  "shares": 106,
+  "value": 112902,
+  "name": "Clark Wealth Partners"
+ },
  "2107719": {
   "shares": 5194,
   "value": 5532181,
@@ -16674,6 +17024,11 @@
   "value": 700879,
   "name": "Artesa Financial Group, LLC"
  },
+ "2109813": {
+  "shares": 1426,
+  "value": 1518326,
+  "name": "Signature Equity Partners, LLC"
+ },
  "2109834": {
   "shares": 1048,
   "value": 1116239,
@@ -16748,6 +17103,11 @@
   "shares": 584,
   "value": 622024,
   "name": "Feynman Point Asset Management LLC"
+ },
+ "2110329": {
+  "shares": 340,
+  "value": 362079,
+  "name": "Cornerstone Financial Management LLC"
  },
  "2110402": {
   "shares": 249,
@@ -16839,11 +17199,6 @@
   "value": 223673,
   "name": "Sunrise Financial Services, LLC"
  },
- "2110897": {
-  "shares": 80228,
-  "value": 85451645,
-  "name": "NLB Skladi, upravljanje premozenja, d.o.o."
- },
  "2110902": {
   "shares": 9424,
   "value": 10037596,
@@ -16899,6 +17254,11 @@
   "value": 1200223,
   "name": "TSG Advice Partners, LLC"
  },
+ "2111359": {
+  "shares": 23463,
+  "value": 24990676,
+  "name": "Frec Markets, Inc."
+ },
  "2111360": {
   "shares": 882,
   "value": 798279,
@@ -16923,11 +17283,6 @@
   "shares": 210,
   "value": 223673,
   "name": "J.E. Simmons & Co., P.C."
- },
- "2111403": {
-  "shares": 3078,
-  "value": 3278453,
-  "name": "LAUREL OAK WEALTH MANAGEMENT, LLC"
  },
  "2111406": {
   "shares": 7310,
@@ -16969,6 +17324,11 @@
   "value": 492081,
   "name": "DECISION INVESTMENTS, INC"
  },
+ "2111655": {
+  "shares": 137455,
+  "value": 146404695,
+  "name": "MISHPACHA HOLDINGS CORP"
+ },
  "2111697": {
   "shares": 1062,
   "value": 1131147,
@@ -16983,6 +17343,11 @@
   "shares": 1438,
   "value": 1531628,
   "name": "Legend Capital Advisors LLC"
+ },
+ "2111759": {
+  "shares": 2019,
+  "value": 2149994,
+  "name": "Braeburn Wealth Management LLC"
  },
  "2111802": {
   "shares": 590,
@@ -17019,6 +17384,11 @@
   "value": 8933672,
   "name": "Tempo Wealth, LLC"
  },
+ "2112006": {
+  "shares": 4560,
+  "value": 4857096,
+  "name": "MCGUIRE CAPITAL ADVISORS INC"
+ },
  "2112081": {
   "shares": 810,
   "value": 862264,
@@ -17033,11 +17403,6 @@
   "shares": 619,
   "value": 659144,
   "name": "Walser Wealth Management Company, A Ltd Liability Co"
- },
- "2112370": {
-  "shares": 2,
-  "value": 2130,
-  "name": "Monetary Solutions, Ltd"
  },
  "2112647": {
   "shares": 201,
@@ -17299,10 +17664,10 @@
   "value": 68532413,
   "name": "TIAA Wealth Investment Management LLC"
  },
- "2126773": {
-  "shares": 28,
-  "value": 29823,
-  "name": "Bravera Wealth"
+ "2126147": {
+  "shares": 102,
+  "value": 108642,
+  "name": "Hamrick Investment Counsel, llc"
  },
  "2126814": {
   "shares": 1323,
@@ -17324,11 +17689,6 @@
   "value": 567704,
   "name": "PW Nova Financial Services LLC"
  },
- "2127509": {
-  "shares": 492096,
-  "value": 524145295,
-  "name": "SEB Asset Management AB"
- },
  "2127787": {
   "shares": 17763,
   "value": 18919972,
@@ -17343,6 +17703,11 @@
   "shares": 369,
   "value": 393026,
   "name": "Northern Lights Advisors, Inc."
+ },
+ "2127823": {
+  "shares": 11421,
+  "value": 12164621,
+  "name": "Emerald Investment Advisers, LLC"
  },
  "2129719": {
   "shares": 1118,
@@ -17383,6 +17748,11 @@
   "shares": 3287,
   "value": 3501017,
   "name": "Collaborative Fund Advisors, LLC"
+ },
+ "2132253": {
+  "shares": 1097,
+  "value": 1168700,
+  "name": "Allied Private Wealth LLC"
  },
  "2132497": {
   "shares": 277,
@@ -17463,11 +17833,6 @@
   "shares": 3,
   "value": 3196,
   "name": "3 FACTOR INDEXING, LLC"
- },
- "2135239": {
-  "shares": 24,
-  "value": 25563,
-  "name": "PlanVest Financial, Inc"
  },
  "2135269": {
   "shares": 265,
@@ -17599,11 +17964,6 @@
   "value": 2475316,
   "name": "N10 ASSETS, LLC"
  },
- "2146944": {
-  "shares": 6257,
-  "value": 6664394,
-  "name": "Evelyn Partners Group Ltd"
- },
  "2146947": {
   "shares": 922,
   "value": 982031,
@@ -17624,10 +17984,10 @@
   "value": 1040613,
   "name": "Schuylkill Financial LLC"
  },
- "2148930": {
-  "shares": 1281,
-  "value": 1364406,
-  "name": "NBH Bank"
+ "2148724": {
+  "shares": 6890,
+  "value": 7339126,
+  "name": "COMPASS FINANCIAL MANAGEMENT LLC"
  },
  "2148988": {
   "shares": 1791,
@@ -17769,6 +18129,11 @@
   "value": 74027229,
   "name": "NATIONAL FARMERS UNION MUTUAL INSURANCE SOCIETY LIMITED(THE)"
  },
+ "2157285": {
+  "shares": 3396,
+  "value": 3616968,
+  "name": "Rothwell Investment Advisors, LLC"
+ },
  "2157691": {
   "shares": 7160,
   "value": 7857246,
@@ -17803,11 +18168,6 @@
   "shares": 1630,
   "value": 930486,
   "name": "Schwarz Investment Partners, Inc."
- },
- "2160137": {
-  "shares": 61,
-  "value": 64972,
-  "name": "KFG LLC"
  },
  "2160654": {
   "shares": 27497,
@@ -17889,11 +18249,6 @@
   "value": 400481,
   "name": "CAVU Wealth Advisors, LLC"
  },
- "2167672": {
-  "shares": 5233,
-  "value": 5574040,
-  "name": "ALPHA SOLUTIONS INVESTMENT ADVISORS LLC"
- },
  "2169712": {
   "shares": 13183,
   "value": 14041211,
@@ -17913,6 +18268,11 @@
   "shares": 1890,
   "value": 2013057,
   "name": "ROWLANDMILLER & PARTNERS.ADV"
+ },
+ "275484": {
+  "shares": 112256,
+  "value": 119564191,
+  "name": "INDEPENDENT FINANCIAL GROUP, LLC"
  },
  "310051": {
   "shares": 18050,
@@ -17954,6 +18314,11 @@
   "value": 431463,
   "name": "THRIVENT FINANCIAL FOR LUTHERANS"
  },
+ "315066": {
+  "shares": 35494113,
+  "value": 37805134918,
+  "name": "FMR LLC"
+ },
  "315080": {
   "shares": 5272,
   "value": 5615258,
@@ -17979,6 +18344,11 @@
   "value": 2139806,
   "name": "EQUITABLE TRUST CO"
  },
+ "350894": {
+  "shares": 887192,
+  "value": 944988832,
+  "name": "SEI INVESTMENTS CO  (SEIC)"
+ },
  "3520": {
   "shares": 688195,
   "value": 733003609,
@@ -17993,11 +18363,6 @@
   "shares": 6294330,
   "value": 6705110980,
   "name": "DIMENSIONAL FUND ADVISORS LP"
- },
- "35442": {
-  "shares": 9185,
-  "value": 9782759,
-  "name": "FIDUCIARY TRUST CO"
  },
  "35527": {
   "shares": 362102,
@@ -18019,20 +18384,45 @@
   "value": 10778721,
   "name": "FIRST AMERICAN TRUST, FSB"
  },
+ "36104": {
+  "shares": 751388,
+  "value": 800310818,
+  "name": "US BANCORP \\DE\\  (USB, USB-PA, USB-PH, USB-PP, USB-PQ, USB-PR, USB-PS)"
+ },
+ "36270": {
+  "shares": 78874,
+  "value": 84009550,
+  "name": "M&T BANK CORP  (MTB, MTB-PH, MTB-PJ, MTB-PK, MTB-PL)"
+ },
  "36644": {
   "shares": 19818,
   "value": 21108349,
   "name": "FIRST NATIONAL BANK OF OMAHA"
+ },
+ "36966": {
+  "shares": 844,
+  "value": 898953,
+  "name": "FIRST HORIZON CORP  (FHN, FHN-PE, FHN-PF, FHN-PH)"
  },
  "38777": {
   "shares": 4171994,
   "value": 3317739615,
   "name": "FRANKLIN TEMPLETON INC  (BEN)"
  },
+ "39263": {
+  "shares": 33106,
+  "value": 35261213,
+  "name": "CULLEN/FROST BANKERS, INC.  (CFR, CFR-PB)"
+ },
  "40729": {
   "shares": 2500,
   "value": 2662775,
   "name": "Ally Financial Inc.  (ALLY)"
+ },
+ "44365": {
+  "shares": 4230,
+  "value": 4505044,
+  "name": "CENTRAL TRUST Co"
  },
  "45319": {
   "shares": 226,
@@ -18043,11 +18433,6 @@
   "shares": 6045,
   "value": 6438,
   "name": "HAZLETT, BURT & WATSON, INC."
- },
- "49205": {
-  "shares": 118723,
-  "value": 126453103,
-  "name": "HUNTINGTON NATIONAL BANK"
  },
  "49969": {
   "shares": 10552,
@@ -18094,6 +18479,11 @@
   "value": 246000,
   "name": "HORIZON BANCORP INC /IN/  (HBNC)"
  },
+ "70858": {
+  "shares": 10409923,
+  "value": 11087712988,
+  "name": "BANK OF AMERICA CORP /DE/  (BAC, BAC-PB, BAC-PE, BAC-PK, BAC-PL, BAC-PM, BAC-PN, BAC-PO, BAC-PP, BAC-PQ, BAC-PS, BML-PG, BML-PL)"
+ },
  "709089": {
   "shares": 2442,
   "value": 2600999,
@@ -18139,15 +18529,15 @@
   "value": 856348,
   "name": "FIRST COMMONWEALTH FINANCIAL CORP /PA/  (FCF)"
  },
+ "713676": {
+  "shares": 622400,
+  "value": 662924454,
+  "name": "PNC FINANCIAL SERVICES GROUP, INC.  (PNC)"
+ },
  "714142": {
   "shares": 192738,
   "value": 205286,
   "name": "TEACHERS RETIREMENT SYSTEM OF THE STATE OF KENTUCKY"
- },
- "714364": {
-  "shares": 596,
-  "value": 635,
-  "name": "OGOREK ANTHONY JOSEPH /NY/ /ADV"
  },
  "714395": {
   "shares": 46731,
@@ -18244,6 +18634,11 @@
   "value": 4889919,
   "name": "STOCK YARDS BANK & TRUST CO"
  },
+ "743127": {
+  "shares": 192994,
+  "value": 205559376,
+  "name": "PINNACLE ASSOCIATES LTD"
+ },
  "748054": {
   "shares": 2293796,
   "value": 2443146588,
@@ -18258,11 +18653,6 @@
   "shares": 53995,
   "value": 57510614,
   "name": "HANCOCK WHITNEY CORP  (HWC, HWCPZ)"
- },
- "750641": {
-  "shares": 20698,
-  "value": 22045689,
-  "name": "BAILARD, INC."
  },
  "752365": {
   "shares": 912,
@@ -18333,11 +18723,6 @@
   "shares": 748,
   "value": 796520,
   "name": "VALLEY NATIONAL ADVISERS INC"
- },
- "7789": {
-  "shares": 321,
-  "value": 341900,
-  "name": "ASSOCIATED BANC-CORP  (ASB, ASBA, ASB-PE, ASB-PF)"
  },
  "778963": {
   "shares": 5417,
@@ -18464,10 +18849,20 @@
   "value": 3317229,
   "name": "PVG ASSET MANAGEMENT CORP"
  },
+ "820478": {
+  "shares": 365471,
+  "value": 389266817,
+  "name": "STRS OHIO"
+ },
  "821197": {
   "shares": 17851,
   "value": 19013682,
   "name": "JOHNSON INVESTMENT COUNSEL INC"
+ },
+ "822581": {
+  "shares": 54599,
+  "value": 58153941,
+  "name": "OPPENHEIMER & CO INC"
  },
  "822648": {
   "shares": 9209,
@@ -18513,11 +18908,6 @@
   "shares": 6361,
   "value": 6774870,
   "name": "PDS Planning, Inc"
- },
- "842180": {
-  "shares": 271670,
-  "value": 289496134,
-  "name": "BANCO BILBAO VIZCAYA ARGENTARIA, S.A.  (BBVA, BBVXF)"
  },
  "842766": {
   "shares": 17133,
@@ -18669,11 +19059,6 @@
   "value": 106720904,
   "name": "FERGUSON WELLMAN CAPITAL MANAGEMENT, INC"
  },
- "869589": {
-  "shares": 474525,
-  "value": 505421323,
-  "name": "NISSAY ASSET MANAGEMENT CORP /JAPAN"
- },
  "872080": {
   "shares": 87545,
   "value": 93245055,
@@ -18719,6 +19104,11 @@
   "value": 776461,
   "name": "WORLD EQUITY GROUP, INC."
  },
+ "882928": {
+  "shares": 4062,
+  "value": 4326477,
+  "name": "TIAA-CREF INDIVIDUAL & INSTITUTIONAL SERVICES, LLC"
+ },
  "883634": {
   "shares": 521,
   "value": 422722,
@@ -18749,6 +19139,11 @@
   "value": 91332117,
   "name": "TOCQUEVILLE ASSET MANAGEMENT L.P."
  },
+ "884414": {
+  "shares": 705797,
+  "value": 751751443,
+  "name": "JACOBS LEVY EQUITY MANAGEMENT, INC"
+ },
  "884423": {
   "shares": 172686,
   "value": 183929586,
@@ -18763,6 +19158,16 @@
   "shares": 4661,
   "value": 4964478,
   "name": "CONNORS INVESTOR SERVICES INC"
+ },
+ "886982": {
+  "shares": 15337942,
+  "value": 16336595576,
+  "name": "GOLDMAN SACHS GROUP INC  (GS, GSCE, GS-PA, GS-PC, GS-PD)"
+ },
+ "887402": {
+  "shares": 2020,
+  "value": 2151523,
+  "name": "GODSEY & GIBB, INC"
  },
  "887602": {
   "shares": 487,
@@ -18804,6 +19209,11 @@
   "value": 13926,
   "name": "DELTA CAPITAL MANAGEMENT LLC"
  },
+ "895213": {
+  "shares": 236368,
+  "value": 251757920,
+  "name": "Capital International, Inc./CA/"
+ },
  "895421": {
   "shares": 19947495,
   "value": 21246281391,
@@ -18823,6 +19233,11 @@
   "shares": 6813,
   "value": 7256594,
   "name": "KORNITZER CAPITAL MANAGEMENT INC /KS"
+ },
+ "898413": {
+  "shares": 226,
+  "value": 240715,
+  "name": "NBT BANK, N.A."
  },
  "898419": {
   "shares": 140325,
@@ -18904,10 +19319,10 @@
   "value": 45026269,
   "name": "BEESE FULMER INVESTMENT MANAGEMENT, INC."
  },
- "912938": {
-  "shares": 1212560,
-  "value": 1304676562,
-  "name": "MASSACHUSETTS FINANCIAL SERVICES CO /MA/"
+ "913760": {
+  "shares": 17561,
+  "value": 16099889,
+  "name": "StoneX Group Inc.  (SNEX)"
  },
  "913990": {
   "shares": 358,
@@ -18918,6 +19333,11 @@
   "shares": 36390906,
   "value": 38760318315,
   "name": "Invesco Ltd.  (IVZ)"
+ },
+ "916542": {
+  "shares": 879039,
+  "value": 936228,
+  "name": "ACADIAN ASSET MANAGEMENT LLC"
  },
  "919079": {
   "shares": 3766689,
@@ -18933,11 +19353,6 @@
   "shares": 223181,
   "value": 237712,
   "name": "AMALGAMATED BANK"
- },
- "919458": {
-  "shares": 25104,
-  "value": 26738521,
-  "name": "ALERUS FINANCIAL NA"
  },
  "919530": {
   "shares": 2000,
@@ -18959,6 +19374,11 @@
   "value": 128736650,
   "name": "MUTUAL OF AMERICA CAPITAL MANAGEMENT LLC"
  },
+ "92230": {
+  "shares": 191100,
+  "value": 203542237,
+  "name": "TRUIST FINANCIAL CORP  (TFC, TFC-PI, TFC-PO, TFC-PR)"
+ },
  "922372": {
   "shares": 8958,
   "value": 9541304,
@@ -18978,11 +19398,6 @@
   "shares": 195,
   "value": 207696,
   "name": "VALLEY WEALTH MANAGERS, INC."
- },
- "924181": {
-  "shares": 11078,
-  "value": 11799289,
-  "name": "LEAVELL INVESTMENT MANAGEMENT, INC."
  },
  "925953": {
   "shares": 443,
@@ -19059,11 +19474,6 @@
   "value": 2919466,
   "name": "PEOPLES BANK /OH"
  },
- "936944": {
-  "shares": 15678,
-  "value": 16698795,
-  "name": "MARTINGALE ASSET MANAGEMENT L P"
- },
  "93751": {
   "shares": 51123227,
   "value": 54451860310,
@@ -19084,6 +19494,11 @@
   "value": 32219578,
   "name": "SUMITOMO LIFE INSURANCE CO"
  },
+ "938076": {
+  "shares": 1035900,
+  "value": 1103347449,
+  "name": "STATE BOARD OF ADMINISTRATION OF FLORIDA RETIREMENT SYSTEM"
+ },
  "938077": {
   "shares": 4174,
   "value": 4445781,
@@ -19098,11 +19513,6 @@
   "shares": 707,
   "value": 753033,
   "name": "MOODY LYNN LIEBERSON & WALKER, LLC"
- },
- "940445": {
-  "shares": 29069,
-  "value": 30961375,
-  "name": "BURNEY CO/"
  },
  "941519": {
   "shares": 29,
@@ -19153,11 +19563,6 @@
   "shares": 24,
   "value": 25563,
   "name": "VANGUARD ADVISERS INC"
- },
- "948046": {
-  "shares": 5245710,
-  "value": 5587258180,
-  "name": "DEUTSCHE BANK AG\\"
  },
  "948669": {
   "shares": 122681,

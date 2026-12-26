@@ -424,11 +424,6 @@
   "value": 17483,
   "name": "RAMSEY QUANTITATIVE SYSTEMS"
  },
- "1133639": {
-  "shares": 13077,
-  "value": 12701167,
-  "name": "NEW YORK LIFE INVESTMENT MANAGEMENT LLC"
- },
  "1133742": {
   "shares": 20510,
   "value": 19920543,
@@ -919,11 +914,6 @@
   "value": 212705,
   "name": "Rathbones Group PLC"
  },
- "1352860": {
-  "shares": 90,
-  "value": 87413,
-  "name": "BLUE BELL PRIVATE WEALTH MANAGEMENT, LLC"
- },
  "1353312": {
   "shares": 77890,
   "value": 75651441,
@@ -1328,11 +1318,6 @@
   "shares": 53837,
   "value": 52289725,
   "name": "EXCHANGE TRADED CONCEPTS, LLC"
- },
- "1457457": {
-  "shares": 329,
-  "value": 319545,
-  "name": "BOLTON SECURITIES CORPORATION"
  },
  "1461790": {
   "shares": 1045,
@@ -1959,11 +1944,6 @@
   "value": 206698697,
   "name": "Swiss National Bank"
  },
- "1582732": {
-  "shares": 262,
-  "value": 254458,
-  "name": "Capital Investment Advisors, LLC"
- },
  "1584087": {
   "shares": 8619,
   "value": 8371290,
@@ -2279,11 +2259,6 @@
   "value": 895502,
   "name": "RFG Advisory, LLC"
  },
- "1633389": {
-  "shares": 310,
-  "value": 301091,
-  "name": "Koshinski Asset Management, Inc."
- },
  "1633445": {
   "shares": 22971,
   "value": 22310813,
@@ -2353,11 +2328,6 @@
   "shares": 1090,
   "value": 1058673,
   "name": "WILLIAM BLAIR INVESTMENT MANAGEMENT, LLC"
- },
- "1645382": {
-  "shares": 1296,
-  "value": 1258870,
-  "name": "MISSION WEALTH MANAGEMENT, LP"
  },
  "1645721": {
   "shares": 23123,
@@ -3734,11 +3704,6 @@
   "value": 971,
   "name": "Davis Capital Management"
  },
- "1812090": {
-  "shares": 4375,
-  "value": 4249547,
-  "name": "Vise Technologies, Inc."
- },
  "1812103": {
   "shares": 6,
   "value": 5828,
@@ -4003,11 +3968,6 @@
   "shares": 15500,
   "value": 15054530,
   "name": "SBI Securities Co., Ltd."
- },
- "1853322": {
-  "shares": 3091,
-  "value": 3002165,
-  "name": "DARK FOREST CAPITAL MANAGEMENT LP"
  },
  "1855713": {
   "shares": 5246,
@@ -5360,8 +5320,8 @@
   "name": "Robocap Asset Management Ltd"
  },
  "2030780": {
-  "shares": 693,
-  "value": 413458,
+  "shares": 3873,
+  "value": 3367326,
   "name": "DIVERSIFY WEALTH MANAGEMENT, LLC"
  },
  "2031235": {
@@ -5624,11 +5584,6 @@
   "value": 259982,
   "name": "AssuredPartners Investment Advisors, LLC"
  },
- "2055554": {
-  "shares": 2,
-  "value": 1943,
-  "name": "Meriwether Wealth & Planning, LLC"
- },
  "2055882": {
   "shares": 22050,
   "value": 21416284,
@@ -5703,11 +5658,6 @@
   "shares": 29,
   "value": 28167,
   "name": "Putney Financial Group LLC"
- },
- "2056922": {
-  "shares": 32,
-  "value": 31080,
-  "name": "Dogwood Wealth Management LLC"
  },
  "2057060": {
   "shares": 34313,

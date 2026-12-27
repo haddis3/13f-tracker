@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-26T02:09:17.243651Z",
+ "generated": "2026-12-27T01:20:24.030078Z",
  "quarters": [
   "2026-09-30"
  ],
  "stocks": {
   "SNDK": {
    "name": "SANDISK CORP",
-   "sharesM": 101.2,
+   "sharesM": 106.7,
    "tl": [
     {
      "q": "2026-09-30",
-     "holders": 1831,
-     "valueB": 170.93,
-     "neu": 1831,
+     "holders": 1877,
+     "valueB": 180.45,
+     "neu": 1877,
      "inc": 0,
      "dec": 0,
      "sold": 0
@@ -106,6 +106,12 @@
      "chg": "NEW"
     },
     {
+     "fund": "JPMORGAN CHASE & CO  (JPM, AMJB, VYLD, JPM-PC, JPM-PD, JPM-PJ, JPM-PK, JPM-PL, JPM-PM)",
+     "shares": "2.2M",
+     "value": "$3.8B",
+     "chg": "NEW"
+    },
+    {
      "fund": "Clear Street Group Inc.",
      "shares": "1.6M",
      "value": "$2.8B",
@@ -130,28 +136,22 @@
      "chg": "NEW"
     },
     {
-     "fund": "CHARLES SCHWAB INVESTMENT MANAGEMENT INC",
-     "shares": "1.0M",
-     "value": "$1.8B",
-     "chg": "NEW"
-    },
-    {
-     "fund": "BANK OF AMERICA CORP /DE/  (BAC, BAC-PB, BAC-PE, BAC-PK, BAC-PL, BAC-PM, BAC-PN, BAC-PO, BAC-PP, BAC-PQ, BAC-PS, BML-PG, BML-PL)",
-     "shares": "999.2K",
-     "value": "$1.7B",
+     "fund": "UBS AM, a distinct business unit of UBS ASSET MANAGEMENT AMERICAS LLC",
+     "shares": "1.1M",
+     "value": "$1.9B",
      "chg": "NEW"
     }
    ]
   },
   "MU": {
    "name": "MICRON TECHNOLOGY",
-   "sharesM": 843.5,
+   "sharesM": 856.0,
    "tl": [
     {
      "q": "2026-09-30",
-     "holders": 3918,
-     "valueB": 869.3,
-     "neu": 3918,
+     "holders": 4052,
+     "valueB": 882.54,
+     "neu": 4052,
      "inc": 0,
      "dec": 0,
      "sold": 0
@@ -290,13 +290,13 @@
   },
   "LITE": {
    "name": "LUMENTUM HLDGS INC",
-   "sharesM": 83.1,
+   "sharesM": 83.2,
    "tl": [
     {
      "q": "2026-09-30",
-     "holders": 1431,
-     "valueB": 76.63,
-     "neu": 1431,
+     "holders": 1443,
+     "valueB": 76.7,
+     "neu": 1443,
      "inc": 0,
      "dec": 0,
      "sold": 0

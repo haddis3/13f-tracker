@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-27T01:20:24.030078Z",
+ "generated": "2026-12-28T02:03:49.424884Z",
  "quarters": [
   "2026-09-30"
  ],
  "stocks": {
   "SNDK": {
    "name": "SANDISK CORP",
-   "sharesM": 106.7,
+   "sharesM": 106.8,
    "tl": [
     {
      "q": "2026-09-30",
-     "holders": 1877,
-     "valueB": 180.45,
-     "neu": 1877,
+     "holders": 1878,
+     "valueB": 180.5,
+     "neu": 1878,
      "inc": 0,
      "dec": 0,
      "sold": 0
@@ -145,13 +145,13 @@
   },
   "MU": {
    "name": "MICRON TECHNOLOGY",
-   "sharesM": 856.0,
+   "sharesM": 836.9,
    "tl": [
     {
      "q": "2026-09-30",
-     "holders": 4052,
-     "valueB": 882.54,
-     "neu": 4052,
+     "holders": 4023,
+     "valueB": 863.12,
+     "neu": 4023,
      "inc": 0,
      "dec": 0,
      "sold": 0
@@ -281,9 +281,9 @@
      "chg": "NEW"
     },
     {
-     "fund": "BANK OF AMERICA CORP /DE/  (BAC, BAC-PB, BAC-PE, BAC-PK, BAC-PL, BAC-PM, BAC-PN, BAC-PO, BAC-PP, BAC-PQ, BAC-PS, BML-PG, BML-PL)",
-     "shares": "10.4M",
-     "value": "$11.1B",
+     "fund": "UBS AM, a distinct business unit of UBS ASSET MANAGEMENT AMERICAS LLC",
+     "shares": "10.2M",
+     "value": "$10.9B",
      "chg": "NEW"
     }
    ]

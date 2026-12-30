@@ -509,11 +509,6 @@
   "value": 99174,
   "name": "RAMSEY QUANTITATIVE SYSTEMS"
  },
- "1133014": {
-  "shares": 85,
-  "value": 147891,
-  "name": "MONETARY MANAGEMENT GROUP INC"
- },
  "1133639": {
   "shares": 20308,
   "value": 35333686,
@@ -658,11 +653,6 @@
   "shares": 58747,
   "value": 102213318,
   "name": "TWO SIGMA INVESTMENTS, LP"
- },
- "1184820": {
-  "shares": 137,
-  "value": 238365,
-  "name": "HOLDERNESS INVESTMENTS CO"
  },
  "1191672": {
   "shares": 75826,
@@ -893,6 +883,11 @@
   "shares": 11227,
   "value": 19535,
   "name": "Janney Montgomery Scott LLC"
+ },
+ "1330387": {
+  "shares": 1298460,
+  "value": 2259177569,
+  "name": "Amundi"
  },
  "1331074": {
   "shares": 1,
@@ -1774,11 +1769,6 @@
   "value": 581123,
   "name": "Boston Trust Walden Corp"
  },
- "1535128": {
-  "shares": 447,
-  "value": 773203,
-  "name": "SBI Okasan Asset Management Co.Ltd."
- },
  "1535293": {
   "shares": 543,
   "value": 944760,
@@ -2233,6 +2223,11 @@
   "shares": 711,
   "value": 1237062,
   "name": "TIEMANN INVESTMENT ADVISORS, LLC"
+ },
+ "1575239": {
+  "shares": 986,
+  "value": 1715725,
+  "name": "Perigon Wealth Management, LLC"
  },
  "1576762": {
   "shares": 651,
@@ -2999,11 +2994,6 @@
   "value": 12048739,
   "name": "Aptus Capital Advisors, LLC"
  },
- "1665198": {
-  "shares": 2140,
-  "value": 2463848,
-  "name": "NorthCoast Asset Management LLC"
- },
  "1665241": {
   "shares": 17986,
   "value": 31293659,
@@ -3743,6 +3733,11 @@
   "shares": 848,
   "value": 1364822,
   "name": "Sound Income Strategies, LLC"
+ },
+ "1731061": {
+  "shares": 1565,
+  "value": 2722504,
+  "name": "Larson Financial Group LLC"
  },
  "1731444": {
   "shares": 904,
@@ -5654,6 +5649,11 @@
   "value": 4137822,
   "name": "AXXCESS WEALTH MANAGEMENT, LLC"
  },
+ "1911253": {
+  "shares": 4648,
+  "value": 7939814,
+  "name": "HB Wealth Management, LLC"
+ },
  "1911342": {
   "shares": 139,
   "value": 241845,
@@ -7009,6 +7009,11 @@
   "value": 205307,
   "name": "Fairfield Financial Advisors, LTD"
  },
+ "2033266": {
+  "shares": 1717,
+  "value": 2987391,
+  "name": "OPTIMIZE FINANCIAL INC."
+ },
  "2033312": {
   "shares": 556,
   "value": 967379,
@@ -8058,6 +8063,11 @@
   "shares": 14563,
   "value": 22911912,
   "name": "Fideuram Asset Management (Ireland) dac"
+ },
+ "2110062": {
+  "shares": 2,
+  "value": 3480,
+  "name": "Birchwood Financial Partners, Inc."
  },
  "2110081": {
   "shares": 295,
@@ -9183,6 +9193,11 @@
   "shares": 328114,
   "value": 570882267,
   "name": "CALIFORNIA PUBLIC EMPLOYEES RETIREMENT SYSTEM"
+ },
+ "919192": {
+  "shares": 28430,
+  "value": 49465,
+  "name": "AMALGAMATED BANK"
  },
  "919458": {
   "shares": 65,

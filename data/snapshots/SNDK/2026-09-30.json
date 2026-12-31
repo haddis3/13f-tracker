@@ -509,6 +509,11 @@
   "value": 99174,
   "name": "RAMSEY QUANTITATIVE SYSTEMS"
  },
+ "1133014": {
+  "shares": 85,
+  "value": 147891,
+  "name": "MONETARY MANAGEMENT GROUP INC"
+ },
  "1133639": {
   "shares": 20308,
   "value": 35333686,
@@ -653,6 +658,11 @@
   "shares": 58747,
   "value": 102213318,
   "name": "TWO SIGMA INVESTMENTS, LP"
+ },
+ "1184820": {
+  "shares": 137,
+  "value": 238365,
+  "name": "HOLDERNESS INVESTMENTS CO"
  },
  "1191672": {
   "shares": 75826,
@@ -1103,11 +1113,6 @@
   "shares": 308,
   "value": 535886,
   "name": "Ionic Capital Management LLC"
- },
- "1386892": {
-  "shares": 7200,
-  "value": 12527208,
-  "name": "APIS CAPITAL ADVISORS, LLC"
  },
  "1386935": {
   "shares": 684,
@@ -1768,6 +1773,11 @@
   "shares": 334,
   "value": 581123,
   "name": "Boston Trust Walden Corp"
+ },
+ "1535128": {
+  "shares": 447,
+  "value": 773203,
+  "name": "SBI Okasan Asset Management Co.Ltd."
  },
  "1535293": {
   "shares": 543,
@@ -2994,6 +3004,11 @@
   "value": 12048739,
   "name": "Aptus Capital Advisors, LLC"
  },
+ "1665198": {
+  "shares": 2140,
+  "value": 2463848,
+  "name": "NorthCoast Asset Management LLC"
+ },
  "1665241": {
   "shares": 17986,
   "value": 31293659,
@@ -3688,11 +3703,6 @@
   "shares": 303,
   "value": 527187,
   "name": "Requisite Capital Management, LLC"
- },
- "1730578": {
-  "shares": 168,
-  "value": 292302,
-  "name": "Vanguard Capital Wealth Advisors"
  },
  "1730630": {
   "shares": 12,

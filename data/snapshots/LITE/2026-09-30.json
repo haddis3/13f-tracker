@@ -104,11 +104,6 @@
   "value": 2234869,
   "name": "SECURIAN ASSET MANAGEMENT, INC"
  },
- "1037389": {
-  "shares": 167510,
-  "value": 162695763,
-  "name": "RENAISSANCE TECHNOLOGIES LLC"
- },
  "1037792": {
   "shares": 33600,
   "value": 32634336,
@@ -683,11 +678,6 @@
   "shares": 492,
   "value": 477860,
   "name": "CREDIT INDUSTRIEL ET COMMERCIAL"
- },
- "1274981": {
-  "shares": 4875,
-  "value": 4734893,
-  "name": "NATIXIS"
  },
  "1276525": {
   "shares": 6500,
@@ -2144,11 +2134,6 @@
   "value": 760497,
   "name": "Trust Asset Management LLC"
  },
- "1610520": {
-  "shares": 531295,
-  "value": 516025582,
-  "name": "UBS Group AG  (UBS)"
- },
  "1610769": {
   "shares": 250,
   "value": 242815,
@@ -2278,11 +2263,6 @@
   "shares": 417,
   "value": 405087,
   "name": "Patten Group, Inc."
- },
- "1633366": {
-  "shares": 15,
-  "value": 14569,
-  "name": "MV CAPITAL MANAGEMENT, INC."
  },
  "1633387": {
   "shares": 922,
@@ -2789,11 +2769,6 @@
   "value": 524480,
   "name": "Avestar Capital, LLC"
  },
- "1705339": {
-  "shares": 54909,
-  "value": 53338693,
-  "name": "MIRAE ASSET GLOBAL ETFS HOLDINGS Ltd."
- },
  "1705711": {
   "shares": 2229,
   "value": 2164939,
@@ -3034,11 +3009,6 @@
   "value": 1194650,
   "name": "MGO ONE SEVEN LLC"
  },
- "1731446": {
-  "shares": 467,
-  "value": 453578,
-  "name": "Prime Capital Investment Advisors, LLC"
- },
  "1731876": {
   "shares": 150,
   "value": 145689,
@@ -3143,11 +3113,6 @@
   "shares": 23053,
   "value": 22390470,
   "name": "Vident Advisory, LLC"
- },
- "1744349": {
-  "shares": 2842,
-  "value": 2760321,
-  "name": "ELEVATION POINT WEALTH PARTNERS, LLC"
  },
  "1745796": {
   "shares": 50000,
@@ -3694,11 +3659,6 @@
   "value": 210763,
   "name": "Procyon Advisors, LLC"
  },
- "1807060": {
-  "shares": 75,
-  "value": 64163,
-  "name": "SHP Wealth Management"
- },
  "1807283": {
   "shares": 9,
   "value": 8741,
@@ -3838,11 +3798,6 @@
   "shares": 6759,
   "value": 6564746,
   "name": "Kestra Advisory Services, LLC"
- },
- "1831577": {
-  "shares": 6472,
-  "value": 6285996,
-  "name": "Jump Financial, LLC"
  },
  "1832097": {
   "shares": 354,
@@ -4493,11 +4448,6 @@
   "shares": 5,
   "value": 5229,
   "name": "DecisionPoint Financial, LLC"
- },
- "1938970": {
-  "shares": 2673,
-  "value": 2596176,
-  "name": "Callan Family Office, LLC"
  },
  "1939202": {
   "shares": 7,
@@ -5265,8 +5215,8 @@
   "name": "SEEDS INVESTOR LLC"
  },
  "2021232": {
-  "shares": 2801,
-  "value": 1671240,
+  "shares": 3873,
+  "value": 3367326,
   "name": "Diversify Advisory Services, LLC"
  },
  "2021442": {
@@ -6758,11 +6708,6 @@
   "shares": 7247,
   "value": 6643553,
   "name": "MIZUHO SECURITIES USA LLC"
- },
- "815917": {
-  "shares": 43045,
-  "value": 40535131,
-  "name": "JONES FINANCIAL COMPANIES LLLP"
  },
  "819864": {
   "shares": 1079,

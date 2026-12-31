@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T02:35:36.377078Z",
+ "generated": "2026-12-31T02:21:58.739069Z",
  "quarters": [
   "2026-09-30"
  ],
@@ -10,9 +10,9 @@
    "tl": [
     {
      "q": "2026-09-30",
-     "holders": 1875,
-     "valueB": 180.5,
-     "neu": 1875,
+     "holders": 1877,
+     "valueB": 180.49,
+     "neu": 1877,
      "inc": 0,
      "dec": 0,
      "sold": 0
@@ -145,25 +145,19 @@
   },
   "MU": {
    "name": "MICRON TECHNOLOGY",
-   "sharesM": 855.9,
+   "sharesM": 847.3,
    "tl": [
     {
      "q": "2026-09-30",
-     "holders": 4046,
-     "valueB": 882.48,
-     "neu": 4046,
+     "holders": 4011,
+     "valueB": 873.34,
+     "neu": 4011,
      "inc": 0,
      "dec": 0,
      "sold": 0
     }
    ],
    "signals": [
-    {
-     "fund": "D. E. Shaw & Co., Inc.",
-     "action": "NEW",
-     "shares": "1.3M",
-     "value": "$1.4B"
-    },
     {
      "fund": "Renaissance Technologies LLC",
      "action": "NEW",
@@ -290,13 +284,13 @@
   },
   "LITE": {
    "name": "LUMENTUM HLDGS INC",
-   "sharesM": 83.2,
+   "sharesM": 82.4,
    "tl": [
     {
      "q": "2026-09-30",
-     "holders": 1443,
-     "valueB": 76.7,
-     "neu": 1443,
+     "holders": 1432,
+     "valueB": 75.92,
+     "neu": 1432,
      "inc": 0,
      "dec": 0,
      "sold": 0
@@ -308,12 +302,6 @@
      "action": "NEW",
      "shares": "113.0K",
      "value": "$109.7M"
-    },
-    {
-     "fund": "Renaissance Technologies LLC",
-     "action": "NEW",
-     "shares": "167.5K",
-     "value": "$162.7M"
     },
     {
      "fund": "Millennium Management LLC",
